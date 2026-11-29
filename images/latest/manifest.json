@@ -1,61 +1,54 @@
 {
-  "target_date": "2026. 11. 27.",
+  "target_date": "2026. 11. 28.",
   "items": [
     {
       "filename": "0.jpg",
-      "title": "Megjelent Barabás Lőrinc új lemeze",
-      "author": "Malik Andrea",
-      "category": "Zene",
-      "url": "https://deszkavizio.hu/megjelent-barabas-lorinc-uj-lemeze/"
+      "title": "Murányi Tünde 60 éves",
+      "author": "Flaisz János",
+      "category": "Színház",
+      "url": "https://deszkavizio.hu/muranyi-tunde-60-eves/"
     },
     {
       "filename": "1.jpg",
-      "title": "Ritkán látható klasszikus mesterművek a HAB-ban",
-      "author": "Malik Andrea",
-      "category": "Képzőművészet",
-      "url": "https://deszkavizio.hu/ritkan-lathato-klasszikus-mestermuvek-a-hab-ban/"
+      "title": "A SopronFest jövő évi mottója: Élni jó",
+      "author": "Bánfi Benedek",
+      "category": "Zene",
+      "url": "https://deszkavizio.hu/a-sopronfest-jovo-evi-mottoja-elni-jo/"
     },
     {
       "filename": "2.jpg",
-      "title": "Ingyenes családi napot tart a Fővárosi Szabó Ervin Könyvtár",
-      "author": "Flaisz János",
-      "category": "Könyv",
-      "url": "https://deszkavizio.hu/ingyenes-csaladi-napot-tart-a-fovarosi-szabo-ervin-konyvtar/"
+      "title": "Véget ért a 61. Velencei Nemzetközi Képzőművészeti Biennále",
+      "author": "Malik Andrea",
+      "category": "Képzőművészet",
+      "url": "https://deszkavizio.hu/veget-ert-a-61-velencei-nemzetkozi-kepzomuveszeti-biennale/"
     },
     {
       "filename": "3.jpg",
-      "title": "Új lemezzel és turnéval jelentkezik a Public Image Ltd.",
-      "author": "Bánfi Benedek",
-      "category": "Zene",
-      "url": "https://deszkavizio.hu/uj-lemezzel-es-turneval-jelentkezik-a-public-image-ltd/"
+      "title": "Hétvégi Filmklub: Kitao Sakurai – Street Fighter (2026)",
+      "author": "Molnár Dóra",
+      "category": "Mozgókép",
+      "url": "https://deszkavizio.hu/hetvegi-filmklub-kitao-sakurai-street-fighter-2026/"
     },
     {
       "filename": "4.jpg",
-      "title": "Öt tajvani dokumentumfilm érkezik a Corvin Moziba a 10. Taiwan Dox keretében",
-      "author": "Molnár Dóra",
-      "category": "Mozgókép",
-      "url": "https://deszkavizio.hu/ot-tajvani-dokumentumfilm-erkezik-a-corvin-moziba-a-10-taiwan-dox-kereteben/"
+      "title": "Véget ért a jubileumi Interferenciák Nemzetközi Színházi Fesztivál",
+      "author": "Flaisz János",
+      "category": "Színház",
+      "url": "https://deszkavizio.hu/veget-ert-a-jubileumi-interferenciak-nemzetkozi-szinhazi-fesztival/"
     },
     {
       "filename": "5.jpg",
-      "title": "Ma kezdődött a TRUST-szimpózium az Örkényben",
+      "title": "Ismét várja a családokat a Nemzeti Színház adventkor",
       "author": "Malik Andrea",
       "category": "Színház",
-      "url": "https://deszkavizio.hu/ma-kezdodott-a-trust-szimpozium-az-orkenyben/"
+      "url": "https://deszkavizio.hu/ismet-varja-a-csaladokat-a-nemzeti-szinhaz-adventkor/"
     },
     {
       "filename": "6.jpg",
-      "title": "Design karácsonyi vásárral és zenés, táncos programokkal várja az érdeklődőket a Fonó a hétvégén",
-      "author": "Bánfi Benedek",
-      "category": "Zene",
-      "url": "https://deszkavizio.hu/design-karacsonyi-vasarral-es-zenes-tancos-programokkal-varja-az-erdeklodoket-a-fono-a-hetvegen/"
-    },
-    {
-      "filename": "7.jpg",
-      "title": "“Igazán elementáris élményt akarok nyújtani az olvasóknak” – Interjú Stefan Ahnhemmel",
-      "author": "Flaisz János",
+      "title": "„Még mindig tud meglepetést okozni a színpad” – interjú Mahó Andreával",
+      "author": "Deszkavízió",
       "category": "Színház",
-      "url": "https://deszkavizio.hu/igazan-elementaris-elmenyt-akarok-nyujtani-az-olvasoknak-interju-stefan-ahnhemmel/"
+      "url": "https://deszkavizio.hu/meg-mindig-tud-meglepetest-okozni-a-szinpad-interju-maho-andreaval/"
     }
   ]
 }
