@@ -1,54 +1,54 @@
 {
-  "target_date": "2026. 11. 28.",
+  "target_date": "2026. 11. 29.",
   "items": [
     {
       "filename": "0.jpg",
-      "title": "Murányi Tünde 60 éves",
+      "title": "Vásárolj a kiadóktól! – Összefogtak a független könyvkiadók",
       "author": "Flaisz János",
-      "category": "Színház",
-      "url": "https://deszkavizio.hu/muranyi-tunde-60-eves/"
+      "category": "Könyv",
+      "url": "https://deszkavizio.hu/vasarolj-a-kiadoktol-osszefogtak-a-fuggetlen-konyvkiadok/"
     },
     {
       "filename": "1.jpg",
-      "title": "A SopronFest jövő évi mottója: Élni jó",
+      "title": "Visszatér A varázsfuvola az Operaházba",
       "author": "Bánfi Benedek",
-      "category": "Zene",
-      "url": "https://deszkavizio.hu/a-sopronfest-jovo-evi-mottoja-elni-jo/"
+      "category": "Opera",
+      "url": "https://deszkavizio.hu/visszater-a-varazsfuvola-az-operahazba/"
     },
     {
       "filename": "2.jpg",
-      "title": "Véget ért a 61. Velencei Nemzetközi Képzőművészeti Biennále",
-      "author": "Malik Andrea",
-      "category": "Képzőművészet",
-      "url": "https://deszkavizio.hu/veget-ert-a-61-velencei-nemzetkozi-kepzomuveszeti-biennale/"
+      "title": "Jótékonysági koncert és árverés a 6 éves Marcell gyógyulásáért",
+      "author": "Flaisz János",
+      "category": "Zene",
+      "url": "https://deszkavizio.hu/jotekonysagi-koncert-es-arveres-a-6-eves-marcell-gyogyulasaert/"
     },
     {
       "filename": "3.jpg",
-      "title": "Hétvégi Filmklub: Kitao Sakurai – Street Fighter (2026)",
-      "author": "Molnár Dóra",
-      "category": "Mozgókép",
-      "url": "https://deszkavizio.hu/hetvegi-filmklub-kitao-sakurai-street-fighter-2026/"
+      "title": "Drakula címmel mutatta be új produkcióját a Pécsi Balett",
+      "author": "Malik Andrea",
+      "category": "Tánc",
+      "url": "https://deszkavizio.hu/drakula-cimmel-mutatta-be-uj-produkciojat-a-pecsi-balett/"
     },
     {
       "filename": "4.jpg",
-      "title": "Véget ért a jubileumi Interferenciák Nemzetközi Színházi Fesztivál",
-      "author": "Flaisz János",
-      "category": "Színház",
-      "url": "https://deszkavizio.hu/veget-ert-a-jubileumi-interferenciak-nemzetkozi-szinhazi-fesztival/"
+      "title": "Hétfőn nyílik a MOME Open CRAFT zárókiállítása",
+      "author": "Malik Andrea",
+      "category": "Képzőművészet",
+      "url": "https://deszkavizio.hu/hetfon-nyilik-a-mome-open-craft-zarokiallitasa/"
     },
     {
       "filename": "5.jpg",
-      "title": "Ismét várja a családokat a Nemzeti Színház adventkor",
-      "author": "Malik Andrea",
-      "category": "Színház",
-      "url": "https://deszkavizio.hu/ismet-varja-a-csaladokat-a-nemzeti-szinhaz-adventkor/"
+      "title": "Új fordításban jelent meg Charles Dickens örökzöld regénye",
+      "author": "Flaisz János",
+      "category": "Könyv",
+      "url": "https://deszkavizio.hu/uj-forditasban-jelent-meg-charles-dickens-orokzold-regenye/"
     },
     {
       "filename": "6.jpg",
-      "title": "„Még mindig tud meglepetést okozni a színpad” – interjú Mahó Andreával",
-      "author": "Deszkavízió",
+      "title": "„A legkilátástalanabb helyzetben sem szabad feladni” – Interjú Czakó Juliannával",
+      "author": "Steindl Gabriella",
       "category": "Színház",
-      "url": "https://deszkavizio.hu/meg-mindig-tud-meglepetest-okozni-a-szinpad-interju-maho-andreaval/"
+      "url": "https://deszkavizio.hu/a-legkilatastalanabb-helyzetben-sem-szabad-feladni-interju-czako-juliannaval/"
     }
   ]
 }
