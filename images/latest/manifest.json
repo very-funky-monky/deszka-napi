@@ -1,54 +1,61 @@
 {
-  "target_date": "2026. 11. 30.",
+  "target_date": "2026. 12. 01.",
   "items": [
     {
       "filename": "0.jpg",
-      "title": "Verdi-gálával tér vissza Anna Netrebko a Magyar Állami Operaházba",
+      "title": "Müller Péter 90 éves",
       "author": "Flaisz János",
-      "category": "Opera",
-      "url": "https://deszkavizio.hu/verdi-galaval-ter-vissza-anna-netrebko-a-magyar-allami-operahazba/"
+      "category": "Színház",
+      "url": "https://deszkavizio.hu/muller-peter-90-eves/"
     },
     {
       "filename": "1.jpg",
-      "title": "Két új alkotóművészeti központ nyílt a Gellérthegyen",
-      "author": "Malik Andrea",
+      "title": "Hiánypótló könyv született a KÉPEZŐ Galéria gondozásában",
+      "author": "Steindl Gabriella",
       "category": "Képzőművészet",
-      "url": "https://deszkavizio.hu/ket-uj-alkotomuveszeti-kozpont-nyilt-a-gellerthegyen/"
+      "url": "https://deszkavizio.hu/__trashed-2/"
     },
     {
       "filename": "2.jpg",
-      "title": "Az online térben épít közösséget a 90 éves Müller Péter",
+      "title": "Magyarul is megjelent az egyik legviccesebb francia fantasy-képregénysorozat",
       "author": "Flaisz János",
       "category": "Könyv",
-      "url": "https://deszkavizio.hu/az-online-terben-epit-kozosseget-a-90-eves-muller-peter/"
+      "url": "https://deszkavizio.hu/homalyka-kepregeny/"
     },
     {
       "filename": "3.jpg",
-      "title": "Látványosan nőtt a hangoskönyvek népszerűsége Magyarországon",
+      "title": "Új vígjáték bemutatóra készül a Zenthe Ferenc Színház",
       "author": "Flaisz János",
-      "category": "Könyv",
-      "url": "https://deszkavizio.hu/latvanyosan-nott-a-hangoskonyvek-nepszerusege-magyarorszagon/"
+      "category": "Színház",
+      "url": "https://deszkavizio.hu/uj-vigjatek-bemutatora-keszul-a-zenthe-ferenc-szinhaz/"
     },
     {
       "filename": "4.jpg",
-      "title": "Ismét látható lesz Budapesten a Feledi Project Cseresznyéskertje, és összművészeti estjük is folytatódik",
+      "title": "Ünnepi hangulat a Budapest Bábszínházban",
       "author": "Bánfi Benedek",
-      "category": "Tánc",
-      "url": "https://deszkavizio.hu/ismet-lathato-lesz-budapesten-a-feledi-project-cseresznyeskertje-es-osszmuveszeti-estjuk-is-folytatodik/"
+      "category": "Színház",
+      "url": "https://deszkavizio.hu/unnepi-hangulat-a-budapest-babszinhazban/"
     },
     {
       "filename": "5.jpg",
-      "title": "Jövőre indul a Vámpírok bálja jubileumi, 20. évada",
-      "author": "Flaisz János",
-      "category": "Színház",
-      "url": "https://deszkavizio.hu/jovore-indul-a-vampirok-balja-jubileumi-20-evada/"
+      "title": "Élő zenével tér vissza a Macskafogó",
+      "author": "Molnár Dóra",
+      "category": "Mozgókép",
+      "url": "https://deszkavizio.hu/elo-zenevel-ter-vissza-a-macskafogo/"
     },
     {
       "filename": "6.jpg",
-      "title": "Kísértet jár a színházban – A 9-es szám alatt a Tháliában",
-      "author": "Bánfi Benedek",
+      "title": "A hónap legjobbja – november",
+      "author": "Deszkavízió",
       "category": "Színház",
-      "url": "https://deszkavizio.hu/kisertet-jar-a-szinhazban-a-9-es-szam-alatt-a-thaliaban/"
+      "url": "https://deszkavizio.hu/a-honap-legjobbja-november-5/"
+    },
+    {
+      "filename": "7.jpg",
+      "title": "„Rengeteg pozitív hozadéka van annak, ha a különböző területek szakmai műhelyei találkozhatnak” – Interjú Sin Edinával",
+      "author": "Flaisz János",
+      "category": "Színház",
+      "url": "https://deszkavizio.hu/rengeteg-pozitiv-hozadeka-van-annak-ha-a-kulonbozo-teruletek-szakmai-muhelyei-talalkozhatnak-interju-sin-edinaval/"
     }
   ]
 }
