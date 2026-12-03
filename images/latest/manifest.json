@@ -1,61 +1,75 @@
 {
-  "target_date": "2026. 12. 01.",
+  "target_date": "2026. 12. 02.",
   "items": [
     {
       "filename": "0.jpg",
-      "title": "Müller Péter 90 éves",
-      "author": "Flaisz János",
+      "title": "Sinkovits Imre előtt tiszteleg a Magyar Színház új kiállítása",
+      "author": "Molnár Dóra",
       "category": "Színház",
-      "url": "https://deszkavizio.hu/muller-peter-90-eves/"
+      "url": "https://deszkavizio.hu/sinkovits-imre-elott-tiszteleg-a-magyar-szinhaz-uj-kiallitasa/"
     },
     {
       "filename": "1.jpg",
-      "title": "Hiánypótló könyv született a KÉPEZŐ Galéria gondozásában",
-      "author": "Steindl Gabriella",
+      "title": "Megnyílt Dezső Tamás egyéni tárlata a Városligetben",
+      "author": "Malik Andrea",
       "category": "Képzőművészet",
-      "url": "https://deszkavizio.hu/__trashed-2/"
+      "url": "https://deszkavizio.hu/megnyilt-dezso-tamas-egyeni-tarlata-a-varosligetben/"
     },
     {
       "filename": "2.jpg",
-      "title": "Magyarul is megjelent az egyik legviccesebb francia fantasy-képregénysorozat",
-      "author": "Flaisz János",
-      "category": "Könyv",
-      "url": "https://deszkavizio.hu/homalyka-kepregeny/"
+      "title": "Tegnap átadták A Vörösmarty Színház Örökös Tagja elismeréseket",
+      "author": "Malik Andrea",
+      "category": "Színház",
+      "url": "https://deszkavizio.hu/tegnap-atadtak-a-vorosmarty-szinhaz-orokos-tagja-elismereseket/"
     },
     {
       "filename": "3.jpg",
-      "title": "Új vígjáték bemutatóra készül a Zenthe Ferenc Színház",
-      "author": "Flaisz János",
+      "title": "Jubileumot ünnepelt a Déryné Társulat",
+      "author": "Bánfi Benedek",
       "category": "Színház",
-      "url": "https://deszkavizio.hu/uj-vigjatek-bemutatora-keszul-a-zenthe-ferenc-szinhaz/"
+      "url": "https://deszkavizio.hu/jubileumot-unnepelt-a-deryne-tarsulat/"
     },
     {
       "filename": "4.jpg",
-      "title": "Ünnepi hangulat a Budapest Bábszínházban",
-      "author": "Bánfi Benedek",
+      "title": "Bejelentette első jövő nyári fellépőit a Kultkikötő",
+      "author": "Malik Andrea",
       "category": "Színház",
-      "url": "https://deszkavizio.hu/unnepi-hangulat-a-budapest-babszinhazban/"
+      "url": "https://deszkavizio.hu/bejelentette-elso-jovo-nyari-fellepoit-a-kultkikoto/"
     },
     {
       "filename": "5.jpg",
-      "title": "Élő zenével tér vissza a Macskafogó",
-      "author": "Molnár Dóra",
-      "category": "Mozgókép",
-      "url": "https://deszkavizio.hu/elo-zenevel-ter-vissza-a-macskafogo/"
+      "title": "POPZAJLÁS Spotlight: Waiting Room – Ne Csak Sírjál! (Amíg Nevetek)",
+      "author": "Bánfi Benedek",
+      "category": "Zene",
+      "url": "https://deszkavizio.hu/popzajlas-spotlight-waiting-room-ne-csak-sirjal-amig-nevetek/"
     },
     {
       "filename": "6.jpg",
-      "title": "A hónap legjobbja – november",
-      "author": "Deszkavízió",
-      "category": "Színház",
-      "url": "https://deszkavizio.hu/a-honap-legjobbja-november-5/"
+      "title": "Árverésre kerül Fekete István Téli berek című regényének eredeti kézirata",
+      "author": "Malik Andrea",
+      "category": "Könyv",
+      "url": "https://deszkavizio.hu/arveresre-kerul-fekete-istvan-teli-berek-cimu-regenyenek-eredeti-kezirata/"
     },
     {
       "filename": "7.jpg",
-      "title": "„Rengeteg pozitív hozadéka van annak, ha a különböző területek szakmai műhelyei találkozhatnak” – Interjú Sin Edinával",
-      "author": "Flaisz János",
+      "title": "Bujtor István nevét viseli a balatonszemesi művelődési ház színházterme",
+      "author": "Molnár Dóra",
       "category": "Színház",
-      "url": "https://deszkavizio.hu/rengeteg-pozitiv-hozadeka-van-annak-ha-a-kulonbozo-teruletek-szakmai-muhelyei-talalkozhatnak-interju-sin-edinaval/"
+      "url": "https://deszkavizio.hu/bujtor-istvan-nevet-viseli-a-balatonszemesi-muvelodesi-haz-szinhazterme/"
+    },
+    {
+      "filename": "8.jpg",
+      "title": "A Városmajorban debütál augusztusban A Pelicot-per",
+      "author": "Malik Andrea",
+      "category": "Színház",
+      "url": "https://deszkavizio.hu/a-varosmajorban-debutal-augusztusban-a-pelicot-per/"
+    },
+    {
+      "filename": "9.jpg",
+      "title": "A hét könyve – Solvej Balle: A térfogatszámításról III.",
+      "author": "Flaisz János",
+      "category": "Könyv",
+      "url": "https://deszkavizio.hu/a-het-konyve-solvej-balle-a-terfogatszamitasrol-iii/"
     }
   ]
 }
