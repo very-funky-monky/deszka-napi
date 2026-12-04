@@ -1,75 +1,75 @@
 {
-  "target_date": "2026. 12. 02.",
+  "target_date": "2026. 12. 03.",
   "items": [
     {
       "filename": "0.jpg",
-      "title": "Sinkovits Imre előtt tiszteleg a Magyar Színház új kiállítása",
+      "title": "Till Attila 55 éves",
       "author": "Molnár Dóra",
-      "category": "Színház",
-      "url": "https://deszkavizio.hu/sinkovits-imre-elott-tiszteleg-a-magyar-szinhaz-uj-kiallitasa/"
+      "category": "Mozgókép",
+      "url": "https://deszkavizio.hu/till-attila-55-eves/"
     },
     {
       "filename": "1.jpg",
-      "title": "Megnyílt Dezső Tamás egyéni tárlata a Városligetben",
-      "author": "Malik Andrea",
-      "category": "Képzőművészet",
-      "url": "https://deszkavizio.hu/megnyilt-dezso-tamas-egyeni-tarlata-a-varosligetben/"
+      "title": "Tudományos gyűjteménnyel bővült a Fővárosi Szabó Ervin Könyvtár",
+      "author": "Flaisz János",
+      "category": "Könyv",
+      "url": "https://deszkavizio.hu/tudomanyos-gyujtemennyel-bovult-a-fovarosi-szabo-ervin-konyvtar/"
     },
     {
       "filename": "2.jpg",
-      "title": "Tegnap átadták A Vörösmarty Színház Örökös Tagja elismeréseket",
-      "author": "Malik Andrea",
-      "category": "Színház",
-      "url": "https://deszkavizio.hu/tegnap-atadtak-a-vorosmarty-szinhaz-orokos-tagja-elismereseket/"
+      "title": "Idén ők kapták az Artisjus előadói és pedagógusi díjait",
+      "author": "Bánfi Benedek",
+      "category": "Zene",
+      "url": "https://deszkavizio.hu/iden-ok-kaptak-az-artisjus-eloadoi-es-pedagogusi-dijait/"
     },
     {
       "filename": "3.jpg",
-      "title": "Jubileumot ünnepelt a Déryné Társulat",
-      "author": "Bánfi Benedek",
-      "category": "Színház",
-      "url": "https://deszkavizio.hu/jubileumot-unnepelt-a-deryne-tarsulat/"
+      "title": "A magyar fazekasság az UNESCO szellemi kulturális örökség listáján",
+      "author": "Malik Andrea",
+      "category": "Képzőművészet",
+      "url": "https://deszkavizio.hu/a-magyar-fazekassag-az-unesco-szellemi-kulturalis-orokseg-listajan/"
     },
     {
       "filename": "4.jpg",
-      "title": "Bejelentette első jövő nyári fellépőit a Kultkikötő",
+      "title": "Gazdag kínálat az Opera adventi műsorában",
       "author": "Malik Andrea",
-      "category": "Színház",
-      "url": "https://deszkavizio.hu/bejelentette-elso-jovo-nyari-fellepoit-a-kultkikoto/"
+      "category": "Opera",
+      "url": "https://deszkavizio.hu/gazdag-kinalat-az-opera-adventi-musoraban/"
     },
     {
       "filename": "5.jpg",
-      "title": "POPZAJLÁS Spotlight: Waiting Room – Ne Csak Sírjál! (Amíg Nevetek)",
-      "author": "Bánfi Benedek",
+      "title": "Adventi koncertekkel és évbúcsúztatóval készül a StEFREM",
+      "author": "Molnár Dóra",
       "category": "Zene",
-      "url": "https://deszkavizio.hu/popzajlas-spotlight-waiting-room-ne-csak-sirjal-amig-nevetek/"
+      "url": "https://deszkavizio.hu/adventi-koncertekkel-es-evbucsuztatoval-keszul-a-stefrem/"
     },
     {
       "filename": "6.jpg",
-      "title": "Árverésre kerül Fekete István Téli berek című regényének eredeti kézirata",
+      "title": "Munkácsy Hímző nő című festménye is szerepel a Virág Judit Galéria téli aukcióján",
       "author": "Malik Andrea",
-      "category": "Könyv",
-      "url": "https://deszkavizio.hu/arveresre-kerul-fekete-istvan-teli-berek-cimu-regenyenek-eredeti-kezirata/"
+      "category": "Képzőművészet",
+      "url": "https://deszkavizio.hu/munkacsy-himzo-no-cimu-festmenye-is-szerepel-a-virag-judit-galeria-teli-aukciojan/"
     },
     {
       "filename": "7.jpg",
-      "title": "Bujtor István nevét viseli a balatonszemesi művelődési ház színházterme",
+      "title": "Közeledik az új Barbenheimer – decemberi moziajánló",
       "author": "Molnár Dóra",
-      "category": "Színház",
-      "url": "https://deszkavizio.hu/bujtor-istvan-nevet-viseli-a-balatonszemesi-muvelodesi-haz-szinhazterme/"
+      "category": "Mozgókép",
+      "url": "https://deszkavizio.hu/kozeledik-az-uj-barbenheimer-decemberi-moziajanlo/"
     },
     {
       "filename": "8.jpg",
-      "title": "A Városmajorban debütál augusztusban A Pelicot-per",
+      "title": "Vasárnap ismét várja a képregények szerelmeseit a Hungarocomix",
       "author": "Malik Andrea",
-      "category": "Színház",
-      "url": "https://deszkavizio.hu/a-varosmajorban-debutal-augusztusban-a-pelicot-per/"
+      "category": "Könyv",
+      "url": "https://deszkavizio.hu/vasarnap-ismet-varja-a-kepregenyek-szerelmeseit-a-hungarocomix/"
     },
     {
       "filename": "9.jpg",
-      "title": "A hét könyve – Solvej Balle: A térfogatszámításról III.",
-      "author": "Flaisz János",
-      "category": "Könyv",
-      "url": "https://deszkavizio.hu/a-het-konyve-solvej-balle-a-terfogatszamitasrol-iii/"
+      "title": "„A popos cukiságom után egy ilyen mélyebb témákkal foglalkozó darab merész vállalás” – interjú Lábas Vikivel",
+      "author": "Bánfi Benedek",
+      "category": "Zene",
+      "url": "https://deszkavizio.hu/a-popos-cukisagom-utan-egy-ilyen-melyebb-temakkal-foglalkozo-darab-meresz-vallalas-interju-labas-vikivel/"
     }
   ]
 }
