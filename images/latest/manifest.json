@@ -1,75 +1,12 @@
 {
-  "target_date": "2026. 12. 03.",
+  "target_date": "2026. 12. 04.",
   "items": [
     {
       "filename": "0.jpg",
-      "title": "Till Attila 55 éves",
-      "author": "Molnár Dóra",
-      "category": "Mozgókép",
-      "url": "https://deszkavizio.hu/till-attila-55-eves/"
-    },
-    {
-      "filename": "1.jpg",
-      "title": "Tudományos gyűjteménnyel bővült a Fővárosi Szabó Ervin Könyvtár",
-      "author": "Flaisz János",
-      "category": "Könyv",
-      "url": "https://deszkavizio.hu/tudomanyos-gyujtemennyel-bovult-a-fovarosi-szabo-ervin-konyvtar/"
-    },
-    {
-      "filename": "2.jpg",
-      "title": "Idén ők kapták az Artisjus előadói és pedagógusi díjait",
+      "title": "Egy kis idő kéne már – premieren a letiltott_ legújabb dala",
       "author": "Bánfi Benedek",
       "category": "Zene",
-      "url": "https://deszkavizio.hu/iden-ok-kaptak-az-artisjus-eloadoi-es-pedagogusi-dijait/"
-    },
-    {
-      "filename": "3.jpg",
-      "title": "A magyar fazekasság az UNESCO szellemi kulturális örökség listáján",
-      "author": "Malik Andrea",
-      "category": "Képzőművészet",
-      "url": "https://deszkavizio.hu/a-magyar-fazekassag-az-unesco-szellemi-kulturalis-orokseg-listajan/"
-    },
-    {
-      "filename": "4.jpg",
-      "title": "Gazdag kínálat az Opera adventi műsorában",
-      "author": "Malik Andrea",
-      "category": "Opera",
-      "url": "https://deszkavizio.hu/gazdag-kinalat-az-opera-adventi-musoraban/"
-    },
-    {
-      "filename": "5.jpg",
-      "title": "Adventi koncertekkel és évbúcsúztatóval készül a StEFREM",
-      "author": "Molnár Dóra",
-      "category": "Zene",
-      "url": "https://deszkavizio.hu/adventi-koncertekkel-es-evbucsuztatoval-keszul-a-stefrem/"
-    },
-    {
-      "filename": "6.jpg",
-      "title": "Munkácsy Hímző nő című festménye is szerepel a Virág Judit Galéria téli aukcióján",
-      "author": "Malik Andrea",
-      "category": "Képzőművészet",
-      "url": "https://deszkavizio.hu/munkacsy-himzo-no-cimu-festmenye-is-szerepel-a-virag-judit-galeria-teli-aukciojan/"
-    },
-    {
-      "filename": "7.jpg",
-      "title": "Közeledik az új Barbenheimer – decemberi moziajánló",
-      "author": "Molnár Dóra",
-      "category": "Mozgókép",
-      "url": "https://deszkavizio.hu/kozeledik-az-uj-barbenheimer-decemberi-moziajanlo/"
-    },
-    {
-      "filename": "8.jpg",
-      "title": "Vasárnap ismét várja a képregények szerelmeseit a Hungarocomix",
-      "author": "Malik Andrea",
-      "category": "Könyv",
-      "url": "https://deszkavizio.hu/vasarnap-ismet-varja-a-kepregenyek-szerelmeseit-a-hungarocomix/"
-    },
-    {
-      "filename": "9.jpg",
-      "title": "„A popos cukiságom után egy ilyen mélyebb témákkal foglalkozó darab merész vállalás” – interjú Lábas Vikivel",
-      "author": "Bánfi Benedek",
-      "category": "Zene",
-      "url": "https://deszkavizio.hu/a-popos-cukisagom-utan-egy-ilyen-melyebb-temakkal-foglalkozo-darab-meresz-vallalas-interju-labas-vikivel/"
+      "url": "https://deszkavizio.hu/egy-kis-ido-kene-mar-premieren-a-letiltott_-legujabb-dala/"
     }
   ]
 }
