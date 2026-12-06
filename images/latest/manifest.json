@@ -1,75 +1,61 @@
 {
-  "target_date": "2026. 12. 04.",
+  "target_date": "2026. 12. 05.",
   "items": [
     {
       "filename": "0.jpg",
-      "title": "Egy kis idő kéne már – premieren a letiltott_ legújabb dala",
+      "title": "Megjelent a BLUSTER legújabb dala a Limonádé",
       "author": "Bánfi Benedek",
       "category": "Zene",
-      "url": "https://deszkavizio.hu/egy-kis-ido-kene-mar-premieren-a-letiltott_-legujabb-dala/"
+      "url": "https://deszkavizio.hu/megjelent-a-bluster-legujabb-dala-a-limonade/"
     },
     {
       "filename": "1.jpg",
-      "title": "Érkezik a svájci pszichedelikus-punk Fomies a Dürer Kertbe",
-      "author": "Bánfi Benedek",
-      "category": "Zene",
-      "url": "https://deszkavizio.hu/erkezik-a-svajci-pszichedelikus-punk-fomies-a-durer-kertbe/"
+      "title": "Ingyenes aukciós kiállítás a Virág Judit Galériában",
+      "author": "Malik Andrea",
+      "category": "Képzőművészet",
+      "url": "https://deszkavizio.hu/ingyenes-aukcios-kiallitas-a-virag-judit-galeriaban/"
     },
     {
       "filename": "2.jpg",
-      "title": "Új bemutatóra készül a Székesfehérvári Balett Színház",
-      "author": "Malik Andrea",
-      "category": "Tánc",
-      "url": "https://deszkavizio.hu/uj-bemutatora-keszul-a-szekesfehervari-balett-szinhaz/"
+      "title": "Egy nap, két történet – A mesekönyv, amely segít megérteni egymást",
+      "author": "Flaisz János",
+      "category": "Könyv",
+      "url": "https://deszkavizio.hu/egy-nap-ket-tortenet-a-mesekonyv-amely-segit-megerteni-egymast/"
     },
     {
       "filename": "3.jpg",
-      "title": "Harmincéves a Szegedi Művésztelep",
-      "author": "Malik Andrea",
-      "category": "Képzőművészet",
-      "url": "https://deszkavizio.hu/harminceves-a-szegedi-muvesztelep/"
+      "title": "Russell Crowe jövőre koncertezni is eljön Budapestre",
+      "author": "Bánfi Benedek",
+      "category": "Zene",
+      "url": "https://deszkavizio.hu/russell-crowe-jovore-koncertezni-is-eljon-budapestre/"
     },
     {
       "filename": "4.jpg",
-      "title": "Új bemutatóra készül a szentesi Tóth József Színház",
-      "author": "Malik Andrea",
-      "category": "Színház",
-      "url": "https://deszkavizio.hu/uj-bemutatora-keszul-a-szentesi-toth-jozsef-szinhaz/"
+      "title": "Hétvégi filmklub – Adventi kiadás: szabad asszociációk alapján",
+      "author": "Molnár Dóra",
+      "category": "Mozgókép",
+      "url": "https://deszkavizio.hu/hetvegi-filmklub-adventi-kiadas-szabad-asszociaciok-alapjan/"
     },
     {
       "filename": "5.jpg",
-      "title": "47 dokumentumfilmmel érkezik a 13. BIDF",
-      "author": "Molnár Dóra",
-      "category": "Mozgókép",
-      "url": "https://deszkavizio.hu/47-dokumentumfilmmel-erkezik-a-13-bidf/"
+      "title": "Klasszikus vígjátékkal indul az év a Szegedi Nemzeti Színházban",
+      "author": "Flaisz János",
+      "category": "Színház",
+      "url": "https://deszkavizio.hu/klasszikus-vigjatekkal-indul-az-ev-a-szegedi-nemzeti-szinhazban/"
     },
     {
       "filename": "6.jpg",
-      "title": "Érkezik a Kolibri új bemutatója, a Matcha latte",
-      "author": "Malik Andrea",
+      "title": "„Éljen Erzsébet!” a Dunától a Han folyóig – összehasonlító elemzés az Elisabeth musicalről (II. rész)",
+      "author": "Szabó Száva Anna",
       "category": "Színház",
-      "url": "https://deszkavizio.hu/erkezik-a-kolibri-uj-bemutatoja-a-matcha-latte/"
+      "url": "https://deszkavizio.hu/eljen-erzsebet-a-dunatol-a-han-folyoig-osszehasonlito-elemzes-az-elisabeth-musicalrol-ii-resz/"
     },
     {
       "filename": "7.jpg",
-      "title": "„Éljen Erzsébet!” a Dunától a Han folyóig – összehasonlító elemzés az Elisabeth musicalről (I. rész)",
-      "author": "Szabó Száva Anna",
+      "title": "Látástól vakulásig – Várj, míg sötét lesz a Tháliában",
+      "author": "Bánfi Benedek",
       "category": "Színház",
-      "url": "https://deszkavizio.hu/eljen-erzsebet-a-dunatol-a-han-folyoig-osszehasonlito-elemzes-az-elisabeth-musicalrol-i-resz/"
-    },
-    {
-      "filename": "8.jpg",
-      "title": "Idén is látható lesz a Kristály a Millenárison",
-      "author": "Malik Andrea",
-      "category": "Tánc",
-      "url": "https://deszkavizio.hu/iden-is-lathato-lesz-a-kristaly-a-millenarison/"
-    },
-    {
-      "filename": "9.jpg",
-      "title": "“Nem feltétlenül a műfaj érdekel, hanem az alkotócsapat” – Interjú Váradi Eszter Sárával",
-      "author": "Flaisz János",
-      "category": "Színház",
-      "url": "https://deszkavizio.hu/nem-feltetlenul-a-mufaj-erdekel-hanem-az-alkotocsapat-interju-varadi-eszter-saraval/"
+      "url": "https://deszkavizio.hu/latastol-vakulasig-varj-mig-sotet-lesz-a-thaliaban/"
     }
   ]
 }
