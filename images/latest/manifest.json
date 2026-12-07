@@ -1,61 +1,61 @@
 {
-  "target_date": "2026. 12. 05.",
+  "target_date": "2026. 12. 06.",
   "items": [
     {
       "filename": "0.jpg",
-      "title": "Megjelent a BLUSTER legújabb dala a Limonádé",
+      "title": "A Sziget után önállóan is visszatér a Bad Nerves",
       "author": "Bánfi Benedek",
       "category": "Zene",
-      "url": "https://deszkavizio.hu/megjelent-a-bluster-legujabb-dala-a-limonade/"
+      "url": "https://deszkavizio.hu/a-sziget-utan-onalloan-is-visszater-a-bad-nerves/"
     },
     {
       "filename": "1.jpg",
-      "title": "Ingyenes aukciós kiállítás a Virág Judit Galériában",
-      "author": "Malik Andrea",
-      "category": "Képzőművészet",
-      "url": "https://deszkavizio.hu/ingyenes-aukcios-kiallitas-a-virag-judit-galeriaban/"
+      "title": "Debrecenbe érkezik Verdi egyik legmegrendítőbb operája",
+      "author": "Flaisz János",
+      "category": "Opera",
+      "url": "https://deszkavizio.hu/debrecenbe-erkezik-verdi-egyik-legmegrenditobb-operaja/"
     },
     {
       "filename": "2.jpg",
-      "title": "Egy nap, két történet – A mesekönyv, amely segít megérteni egymást",
-      "author": "Flaisz János",
-      "category": "Könyv",
-      "url": "https://deszkavizio.hu/egy-nap-ket-tortenet-a-mesekonyv-amely-segit-megerteni-egymast/"
+      "title": "Karácsonykor indul az új Harry Potter-sorozat",
+      "author": "Molnár Dóra",
+      "category": "Mozgókép",
+      "url": "https://deszkavizio.hu/karacsonykor-indul-az-uj-harry-potter-sorozat/"
     },
     {
       "filename": "3.jpg",
-      "title": "Russell Crowe jövőre koncertezni is eljön Budapestre",
+      "title": "Digitalizált Schubert-művek váltak hozzáférhetővé az OSZK Copia felületén",
       "author": "Bánfi Benedek",
       "category": "Zene",
-      "url": "https://deszkavizio.hu/russell-crowe-jovore-koncertezni-is-eljon-budapestre/"
+      "url": "https://deszkavizio.hu/digitalizalt-schubert-muvek-valtak-hozzaferhetove-az-oszk-copia-feluleten/"
     },
     {
       "filename": "4.jpg",
-      "title": "Hétvégi filmklub – Adventi kiadás: szabad asszociációk alapján",
-      "author": "Molnár Dóra",
-      "category": "Mozgókép",
-      "url": "https://deszkavizio.hu/hetvegi-filmklub-adventi-kiadas-szabad-asszociaciok-alapjan/"
+      "title": "Megnyílt az Ex Novo a Szépművészeti Múzeumban",
+      "author": "Malik Andrea",
+      "category": "Képzőművészet",
+      "url": "https://deszkavizio.hu/megnyilt-az-ex-novo-a-szepmuveszeti-muzeumban/"
     },
     {
       "filename": "5.jpg",
-      "title": "Klasszikus vígjátékkal indul az év a Szegedi Nemzeti Színházban",
-      "author": "Flaisz János",
+      "title": "Romantikus óceáni utazásra hív az Orfeum új bemutatója",
+      "author": "Steindl Gabriella",
       "category": "Színház",
-      "url": "https://deszkavizio.hu/klasszikus-vigjatekkal-indul-az-ev-a-szegedi-nemzeti-szinhazban/"
+      "url": "https://deszkavizio.hu/romantikus-oceani-utazasra-hiv-az-orfeum-uj-bemutatoja/"
     },
     {
       "filename": "6.jpg",
-      "title": "„Éljen Erzsébet!” a Dunától a Han folyóig – összehasonlító elemzés az Elisabeth musicalről (II. rész)",
+      "title": "„Éljen Erzsébet!” a Dunától a Han folyóig – összehasonlító elemzés az Elisabeth musicalről (III. rész)",
       "author": "Szabó Száva Anna",
       "category": "Színház",
-      "url": "https://deszkavizio.hu/eljen-erzsebet-a-dunatol-a-han-folyoig-osszehasonlito-elemzes-az-elisabeth-musicalrol-ii-resz/"
+      "url": "https://deszkavizio.hu/eljen-erzsebet-a-dunatol-a-han-folyoig-osszehasonlito-elemzes-az-elisabeth-musicalrol-iii-resz/"
     },
     {
       "filename": "7.jpg",
-      "title": "Látástól vakulásig – Várj, míg sötét lesz a Tháliában",
-      "author": "Bánfi Benedek",
-      "category": "Színház",
-      "url": "https://deszkavizio.hu/latastol-vakulasig-varj-mig-sotet-lesz-a-thaliaban/"
+      "title": "“Szeretem elkalauzolni az olvasóimat is a rendőrségi kordonok mögé” – Interjú Jørn Lier Horst norvég krimiíróval",
+      "author": "Flaisz János",
+      "category": "Könyv",
+      "url": "https://deszkavizio.hu/szeretem-elkalauzolni-az-olvasoimat-is-a-rendorsegi-kordonok-moge-interju-jorn-lier-horst-norveg-krimiiroval/"
     }
   ]
 }
