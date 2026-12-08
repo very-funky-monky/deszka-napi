@@ -1,61 +1,82 @@
 {
-  "target_date": "2026. 12. 06.",
+  "target_date": "2026. 12. 07.",
   "items": [
     {
       "filename": "0.jpg",
-      "title": "A Sziget után önállóan is visszatér a Bad Nerves",
-      "author": "Bánfi Benedek",
-      "category": "Zene",
-      "url": "https://deszkavizio.hu/a-sziget-utan-onalloan-is-visszater-a-bad-nerves/"
+      "title": "Pitti Katalin 75 éves",
+      "author": "Szabó Száva Anna",
+      "category": "Opera",
+      "url": "https://deszkavizio.hu/pitti-katalin-75-eves/"
     },
     {
       "filename": "1.jpg",
-      "title": "Debrecenbe érkezik Verdi egyik legmegrendítőbb operája",
-      "author": "Flaisz János",
-      "category": "Opera",
-      "url": "https://deszkavizio.hu/debrecenbe-erkezik-verdi-egyik-legmegrenditobb-operaja/"
+      "title": "Újabb történelmi alakokkal bővült a Sorsfordítók",
+      "author": "Molnár Dóra",
+      "category": "Mozgókép",
+      "url": "https://deszkavizio.hu/ujabb-tortenelmi-alakokkal-bovult-a-sorsforditok/"
     },
     {
       "filename": "2.jpg",
-      "title": "Karácsonykor indul az új Harry Potter-sorozat",
-      "author": "Molnár Dóra",
-      "category": "Mozgókép",
-      "url": "https://deszkavizio.hu/karacsonykor-indul-az-uj-harry-potter-sorozat/"
+      "title": "Adventi programok a Víg Szalonban",
+      "author": "Malik Andrea",
+      "category": "Színház",
+      "url": "https://deszkavizio.hu/adventi-programok-a-vig-szalonban/"
     },
     {
       "filename": "3.jpg",
-      "title": "Digitalizált Schubert-művek váltak hozzáférhetővé az OSZK Copia felületén",
-      "author": "Bánfi Benedek",
-      "category": "Zene",
-      "url": "https://deszkavizio.hu/digitalizalt-schubert-muvek-valtak-hozzaferhetove-az-oszk-copia-feluleten/"
+      "title": "Mundruczó Kornél filmje nyitja a Palm Springs-i filmfesztivált",
+      "author": "Molnár Dóra",
+      "category": "Mozgókép",
+      "url": "https://deszkavizio.hu/mundruczo-kornel-filmje-nyitja-a-palm-springs-i-filmfesztivalt/"
     },
     {
       "filename": "4.jpg",
-      "title": "Megnyílt az Ex Novo a Szépművészeti Múzeumban",
+      "title": "Stühmer-kiállítás a Magyar Kereskedelmi és Vendéglátóipari Múzeumban",
       "author": "Malik Andrea",
       "category": "Képzőművészet",
-      "url": "https://deszkavizio.hu/megnyilt-az-ex-novo-a-szepmuveszeti-muzeumban/"
+      "url": "https://deszkavizio.hu/stuhmer-kiallitas-a-magyar-kereskedelmi-es-vendeglatoipari-muzeumban/"
     },
     {
       "filename": "5.jpg",
-      "title": "Romantikus óceáni utazásra hív az Orfeum új bemutatója",
-      "author": "Steindl Gabriella",
+      "title": "Átadták az idei Prima Primissima Díjakat",
+      "author": "Malik Andrea",
       "category": "Színház",
-      "url": "https://deszkavizio.hu/romantikus-oceani-utazasra-hiv-az-orfeum-uj-bemutatoja/"
+      "url": "https://deszkavizio.hu/atadtak-az-idei-prima-primissima-dijakat-2/"
     },
     {
       "filename": "6.jpg",
-      "title": "„Éljen Erzsébet!” a Dunától a Han folyóig – összehasonlító elemzés az Elisabeth musicalről (III. rész)",
-      "author": "Szabó Száva Anna",
-      "category": "Színház",
-      "url": "https://deszkavizio.hu/eljen-erzsebet-a-dunatol-a-han-folyoig-osszehasonlito-elemzes-az-elisabeth-musicalrol-iii-resz/"
+      "title": "Megjöttek a friss, STAGE magyar zenei díj jelöltjei",
+      "author": "Bánfi Benedek",
+      "category": "Zene",
+      "url": "https://deszkavizio.hu/megjottek-a-friss-stage-magyar-zenei-dij-jeloltjei/"
     },
     {
       "filename": "7.jpg",
-      "title": "“Szeretem elkalauzolni az olvasóimat is a rendőrségi kordonok mögé” – Interjú Jørn Lier Horst norvég krimiíróval",
-      "author": "Flaisz János",
-      "category": "Könyv",
-      "url": "https://deszkavizio.hu/szeretem-elkalauzolni-az-olvasoimat-is-a-rendorsegi-kordonok-moge-interju-jorn-lier-horst-norveg-krimiiroval/"
+      "title": "Kihirdették az Újszegedi Szabadtéri 2027-es műsorát",
+      "author": "Malik Andrea",
+      "category": "Színház",
+      "url": "https://deszkavizio.hu/kihirdettek-az-ujszegedi-szabadteri-2027-es-musorat/"
+    },
+    {
+      "filename": "8.jpg",
+      "title": "Két budapesti stadionkoncert után Pitbull a Szigeten is fellép",
+      "author": "Bánfi Benedek",
+      "category": "Zene",
+      "url": "https://deszkavizio.hu/ket-budapesti-stadionkoncert-utan-pitbull-a-szigeten-is-fellep/"
+    },
+    {
+      "filename": "9.jpg",
+      "title": "2027-ben sem marad el a Budapesti Színházak Éjszakája",
+      "author": "Malik Andrea",
+      "category": "Színház",
+      "url": "https://deszkavizio.hu/2027-ben-sem-marad-el-a-budapesti-szinhazak-ejszakaja/"
+    },
+    {
+      "filename": "10.jpg",
+      "title": "Nem mindig a sárga úton – Kritika a Wicked musicalről",
+      "author": "Ráth Orsolya",
+      "category": "Színház",
+      "url": "https://deszkavizio.hu/nem-mindig-a-sarga-uton-kritika-a-wicked-musicalrol/"
     }
   ]
 }
