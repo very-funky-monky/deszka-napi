@@ -1,82 +1,68 @@
 {
-  "target_date": "2026. 12. 07.",
+  "target_date": "2026. 12. 08.",
   "items": [
     {
       "filename": "0.jpg",
-      "title": "Pitti Katalin 75 éves",
-      "author": "Szabó Száva Anna",
-      "category": "Opera",
-      "url": "https://deszkavizio.hu/pitti-katalin-75-eves/"
+      "title": "Beton.Hofi, Sisi, Co Lee – megjöttek a VéNégy első fellépői",
+      "author": "Bánfi Benedek",
+      "category": "Zene",
+      "url": "https://deszkavizio.hu/beton-hofi-sisi-co-lee-megjottek-a-venegy-elso-fellepoi/"
     },
     {
       "filename": "1.jpg",
-      "title": "Újabb történelmi alakokkal bővült a Sorsfordítók",
-      "author": "Molnár Dóra",
-      "category": "Mozgókép",
-      "url": "https://deszkavizio.hu/ujabb-tortenelmi-alakokkal-bovult-a-sorsforditok/"
+      "title": "Bornemisza Eszter lett az Év Textilművésze 2026-ban",
+      "author": "Malik Andrea",
+      "category": "Képzőművészet",
+      "url": "https://deszkavizio.hu/bornemisza-eszter-lett-az-ev-textilmuvesze-2026-ban/"
     },
     {
       "filename": "2.jpg",
-      "title": "Adventi programok a Víg Szalonban",
+      "title": "Emléktáblát avattak Balázsovits Lajos tiszteletére Nagykanizsán",
       "author": "Malik Andrea",
       "category": "Színház",
-      "url": "https://deszkavizio.hu/adventi-programok-a-vig-szalonban/"
+      "url": "https://deszkavizio.hu/emlektablat-avattak-balazsovits-lajos-tiszteletere-nagykanizsan/"
     },
     {
       "filename": "3.jpg",
-      "title": "Mundruczó Kornél filmje nyitja a Palm Springs-i filmfesztivált",
-      "author": "Molnár Dóra",
-      "category": "Mozgókép",
-      "url": "https://deszkavizio.hu/mundruczo-kornel-filmje-nyitja-a-palm-springs-i-filmfesztivalt/"
+      "title": "Megnyílt a Régi karácsonyok története című kiállítás",
+      "author": "Malik Andrea",
+      "category": "Zene",
+      "url": "https://deszkavizio.hu/megnyilt-a-regi-karacsonyok-tortenete-cimu-kiallitas/"
     },
     {
       "filename": "4.jpg",
-      "title": "Stühmer-kiállítás a Magyar Kereskedelmi és Vendéglátóipari Múzeumban",
+      "title": "Az Otellóval nyitotta meg évadát tegnap a milánói Scala",
       "author": "Malik Andrea",
-      "category": "Képzőművészet",
-      "url": "https://deszkavizio.hu/stuhmer-kiallitas-a-magyar-kereskedelmi-es-vendeglatoipari-muzeumban/"
+      "category": "Opera",
+      "url": "https://deszkavizio.hu/az-otelloval-nyitotta-meg-evadat-tegnap-a-milanoi-scala/"
     },
     {
       "filename": "5.jpg",
-      "title": "Átadták az idei Prima Primissima Díjakat",
+      "title": "Meghitt dallamok, szívből jövő találkozások a Budapesti Kongresszusi Központban",
       "author": "Malik Andrea",
-      "category": "Színház",
-      "url": "https://deszkavizio.hu/atadtak-az-idei-prima-primissima-dijakat-2/"
+      "category": "Zene",
+      "url": "https://deszkavizio.hu/meghitt-dallamok-szivbol-jovo-talalkozasok-a-budapesti-kongresszusi-kozpontban/"
     },
     {
       "filename": "6.jpg",
-      "title": "Megjöttek a friss, STAGE magyar zenei díj jelöltjei",
-      "author": "Bánfi Benedek",
-      "category": "Zene",
-      "url": "https://deszkavizio.hu/megjottek-a-friss-stage-magyar-zenei-dij-jeloltjei/"
+      "title": "December 16-ig várják a jelöléseket a Babicsek Bernát-díjra",
+      "author": "Malik Andrea",
+      "category": "Színház",
+      "url": "https://deszkavizio.hu/december-16-ig-varjak-a-jeloleseket-a-babicsek-bernat-dijra/"
     },
     {
       "filename": "7.jpg",
-      "title": "Kihirdették az Újszegedi Szabadtéri 2027-es műsorát",
-      "author": "Malik Andrea",
-      "category": "Színház",
-      "url": "https://deszkavizio.hu/kihirdettek-az-ujszegedi-szabadteri-2027-es-musorat/"
+      "title": "Az elképzelhetetlen tragédia és ami utána jött – Elolvastuk Dr. Rátkai Tímea új true crime könyvét",
+      "author": "Flaisz János",
+      "category": "Könyv",
+      "url": "https://deszkavizio.hu/az-elkepzelhetetlen-tragedia-es-ami-utana-jott-elolvastuk-dr-ratkai-timea-uj-true-crime-konyvet/"
     },
     {
       "filename": "8.jpg",
-      "title": "Két budapesti stadionkoncert után Pitbull a Szigeten is fellép",
+      "title": "„Ami az egyiket nem érdekli, abba a másik beleőrül” – interjú Klem Viktorral és Veress Györggyel",
       "author": "Bánfi Benedek",
-      "category": "Zene",
-      "url": "https://deszkavizio.hu/ket-budapesti-stadionkoncert-utan-pitbull-a-szigeten-is-fellep/"
-    },
-    {
-      "filename": "9.jpg",
-      "title": "2027-ben sem marad el a Budapesti Színházak Éjszakája",
-      "author": "Malik Andrea",
       "category": "Színház",
-      "url": "https://deszkavizio.hu/2027-ben-sem-marad-el-a-budapesti-szinhazak-ejszakaja/"
-    },
-    {
-      "filename": "10.jpg",
-      "title": "Nem mindig a sárga úton – Kritika a Wicked musicalről",
-      "author": "Ráth Orsolya",
-      "category": "Színház",
-      "url": "https://deszkavizio.hu/nem-mindig-a-sarga-uton-kritika-a-wicked-musicalrol/"
+      "url": "https://deszkavizio.hu/ami-az-egyiket-nem-erdekli-abba-a-masik-beleorul-interju-klem-viktorral-es-veress-gyorggyel/"
     }
   ]
 }
