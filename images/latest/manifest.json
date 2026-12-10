@@ -1,68 +1,75 @@
 {
-  "target_date": "2026. 12. 08.",
+  "target_date": "2026. 12. 09.",
   "items": [
     {
       "filename": "0.jpg",
-      "title": "Beton.Hofi, Sisi, Co Lee – megjöttek a VéNégy első fellépői",
-      "author": "Bánfi Benedek",
-      "category": "Zene",
-      "url": "https://deszkavizio.hu/beton-hofi-sisi-co-lee-megjottek-a-venegy-elso-fellepoi/"
+      "title": "Az elmúlt 20 év írásait olvashatjuk Szabó T. Anna új esszékötetében",
+      "author": "Flaisz János",
+      "category": "Könyv",
+      "url": "https://deszkavizio.hu/az-elmult-20-ev-irasait-olvashatjuk-szabo-t-anna-uj-esszekoteteben/"
     },
     {
       "filename": "1.jpg",
-      "title": "Bornemisza Eszter lett az Év Textilművésze 2026-ban",
-      "author": "Malik Andrea",
-      "category": "Képzőművészet",
-      "url": "https://deszkavizio.hu/bornemisza-eszter-lett-az-ev-textilmuvesze-2026-ban/"
+      "title": "Kanadai–magyar koprodukció is versenyben a Spirit Awards díjáért",
+      "author": "Molnár Dóra",
+      "category": "Mozgókép",
+      "url": "https://deszkavizio.hu/kanadai-magyar-koprodukcio-is-versenyben-a-spirit-awards-dijaert/"
     },
     {
       "filename": "2.jpg",
-      "title": "Emléktáblát avattak Balázsovits Lajos tiszteletére Nagykanizsán",
-      "author": "Malik Andrea",
-      "category": "Színház",
-      "url": "https://deszkavizio.hu/emlektablat-avattak-balazsovits-lajos-tiszteletere-nagykanizsan/"
+      "title": "Január 8-án újévköszöntő gálával várja a közönséget a Hagyományok Háza a Müpában",
+      "author": "Bánfi Benedek",
+      "category": "Tánc",
+      "url": "https://deszkavizio.hu/januar-8-an-ujevkoszonto-galaval-varja-a-kozonseget-a-hagyomanyok-haza-a-mupaban/"
     },
     {
       "filename": "3.jpg",
-      "title": "Megnyílt a Régi karácsonyok története című kiállítás",
+      "title": "Megnyílt Árkossy István tárlata a Műcsarnokban",
       "author": "Malik Andrea",
-      "category": "Zene",
-      "url": "https://deszkavizio.hu/megnyilt-a-regi-karacsonyok-tortenete-cimu-kiallitas/"
+      "category": "Képzőművészet",
+      "url": "https://deszkavizio.hu/megnyilt-arkossy-istvan-tarlata-a-mucsarnokban/"
     },
     {
       "filename": "4.jpg",
-      "title": "Az Otellóval nyitotta meg évadát tegnap a milánói Scala",
+      "title": "Luca De Fuscót választották az Európai Színházi Unió elnökévé",
       "author": "Malik Andrea",
-      "category": "Opera",
-      "url": "https://deszkavizio.hu/az-otelloval-nyitotta-meg-evadat-tegnap-a-milanoi-scala/"
+      "category": "Színház",
+      "url": "https://deszkavizio.hu/luca-de-fuscot-valasztottak-az-europai-szinhazi-unio-elnokeve/"
     },
     {
       "filename": "5.jpg",
-      "title": "Meghitt dallamok, szívből jövő találkozások a Budapesti Kongresszusi Központban",
-      "author": "Malik Andrea",
+      "title": "Két csávó, aréna hangzás – jön a Royal Blood a Szigetre",
+      "author": "Bánfi Benedek",
       "category": "Zene",
-      "url": "https://deszkavizio.hu/meghitt-dallamok-szivbol-jovo-talalkozasok-a-budapesti-kongresszusi-kozpontban/"
+      "url": "https://deszkavizio.hu/ket-csavo-arena-hangzas-jon-a-royal-blood-a-szigetre/"
     },
     {
       "filename": "6.jpg",
-      "title": "December 16-ig várják a jelöléseket a Babicsek Bernát-díjra",
+      "title": "Pál D. Attilát nevezték ki a Marosvásárhelyi Nemzeti Színház vezérigazgatójává",
       "author": "Malik Andrea",
       "category": "Színház",
-      "url": "https://deszkavizio.hu/december-16-ig-varjak-a-jeloleseket-a-babicsek-bernat-dijra/"
+      "url": "https://deszkavizio.hu/pal-d-attilat-neveztek-ki-a-marosvasarhelyi-nemzeti-szinhaz-vezerigazgatojava/"
     },
     {
       "filename": "7.jpg",
-      "title": "Az elképzelhetetlen tragédia és ami utána jött – Elolvastuk Dr. Rátkai Tímea új true crime könyvét",
-      "author": "Flaisz János",
-      "category": "Könyv",
-      "url": "https://deszkavizio.hu/az-elkepzelhetetlen-tragedia-es-ami-utana-jott-elolvastuk-dr-ratkai-timea-uj-true-crime-konyvet/"
+      "title": "Már látogatható a Várkert Bazár legújabb szabadtéri kiállítása",
+      "author": "Malik Andrea",
+      "category": "Képzőművészet",
+      "url": "https://deszkavizio.hu/mar-latogathato-a-varkert-bazar-legujabb-szabadteri-kiallitasa/"
     },
     {
       "filename": "8.jpg",
-      "title": "„Ami az egyiket nem érdekli, abba a másik beleőrül” – interjú Klem Viktorral és Veress Györggyel",
+      "title": "Mexikóban forgatott videóval emlékszik a nyárra a Palo Canto",
       "author": "Bánfi Benedek",
-      "category": "Színház",
-      "url": "https://deszkavizio.hu/ami-az-egyiket-nem-erdekli-abba-a-masik-beleorul-interju-klem-viktorral-es-veress-gyorggyel/"
+      "category": "Zene",
+      "url": "https://deszkavizio.hu/mexikoi-turne-videoval-emlekszik-a-nyarra-a-palo-canto/"
+    },
+    {
+      "filename": "9.jpg",
+      "title": "A hét könyve – Hidas Bence: A halál menedéke",
+      "author": "Flaisz János",
+      "category": "Könyv",
+      "url": "https://deszkavizio.hu/a-het-konyve-hidas-bence-a-halal-menedeke/"
     }
   ]
 }
