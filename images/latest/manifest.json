@@ -1,75 +1,61 @@
 {
-  "target_date": "2026. 12. 11.",
+  "target_date": "2026. 12. 12.",
   "items": [
     {
       "filename": "0.jpg",
-      "title": "Újabb novellaszínházi előadás bemutatójára készül a 6SZÍN",
+      "title": "Müller Péter Sziámi 75 éves",
       "author": "Flaisz János",
       "category": "Színház",
-      "url": "https://deszkavizio.hu/ujabb-novellaszinhazi-eloadas-bemutatojara-keszul-a-6szin/"
+      "url": "https://deszkavizio.hu/muller-peter-sziami-75-eves/"
     },
     {
       "filename": "1.jpg",
-      "title": "Elhallgatott történetek a Capa Központ új kiállításán",
-      "author": "Malik Andrea",
-      "category": "Képzőművészet",
-      "url": "https://deszkavizio.hu/elhallgatott-tortenetek-a-capa-kozpont-uj-kiallitasan/"
+      "title": "Tudományos igényű kötet jelent meg a magyar jazzéletről",
+      "author": "Flaisz János",
+      "category": "Könyv",
+      "url": "https://deszkavizio.hu/tudomanyos-igenyu-kotet-jelent-meg-a-magyar-jazzeletrol/"
     },
     {
       "filename": "2.jpg",
-      "title": "17 év után megszűnik a Vevo zenei videós platform",
+      "title": "Jason Derulo és Shaggy is jön a Deja Vu Fesztiválra",
       "author": "Bánfi Benedek",
       "category": "Zene",
-      "url": "https://deszkavizio.hu/17-ev-utan-megszunik-a-vevo-zenei-videos-platform/"
+      "url": "https://deszkavizio.hu/jason-derulo-es-shaggy-is-jon-a-deja-vu-fesztivalra/"
     },
     {
       "filename": "3.jpg",
-      "title": "Molnár klasszikusát próbálja a Zenthe Ferenc Színház Társulata",
+      "title": "Elhunyt Pásztor Erzsi",
       "author": "Malik Andrea",
       "category": "Színház",
-      "url": "https://deszkavizio.hu/molnar-klasszikusat-probalja-a-zenthe-ferenc-szinhaz-tarsulata/"
+      "url": "https://deszkavizio.hu/elhunyt-pasztor-erzsi/"
     },
     {
       "filename": "4.jpg",
-      "title": "Visszatérnek a Neurotic-dalok, Pajor Tamással, de nélküle – showműsor a Budapest Parkban",
-      "author": "Bánfi Benedek",
-      "category": "Zene",
-      "url": "https://deszkavizio.hu/visszaternek-a-neurotic-dalok-pajor-tamassal-de-nelkule-showmusor-a-budapest-parkban/"
+      "title": "Hétvégi filmklub: Herendi Gábor – Karácsonyra megjövök (2026)",
+      "author": "Molnár Dóra",
+      "category": "Mozgókép",
+      "url": "https://deszkavizio.hu/hetvegi-filmklub-herendi-gabor-karacsonyra-megjovok-2026/"
     },
     {
       "filename": "5.jpg",
-      "title": "Visszatér a Lakmé az Opera műsorára",
+      "title": "Már látogatható a Pneuma Cosmic a Ludwig Múzeumban",
       "author": "Malik Andrea",
-      "category": "Opera",
-      "url": "https://deszkavizio.hu/visszater-a-lakme-az-opera-musorara/"
+      "category": "Képzőművészet",
+      "url": "https://deszkavizio.hu/mar-latogathato-a-pneuma-cosmic-a-ludwig-muzeumban/"
     },
     {
       "filename": "6.jpg",
-      "title": "Monumentális koncertshow-val ünneplik a Rómeó és Júlia musicalt",
-      "author": "Flaisz János",
-      "category": "Színház",
-      "url": "https://deszkavizio.hu/monumentalis-koncertshow-val-unneplik-a-romeo-es-julia-musicalt/"
+      "title": "A Győri Balett és a Széchenyi István Egyetem együttműködik a fenntartásában működő Tánc- és Képzőművészeti Általános Iskolával",
+      "author": "Bánfi Benedek",
+      "category": "Tánc",
+      "url": "https://deszkavizio.hu/a-gyori-balett-es-a-szechenyi-istvan-egyetem-egyuttmukodik-a-fenntartasaban-mukodo-tanc-es-kepzomuveszeti-altalanos-iskolaval/"
     },
     {
       "filename": "7.jpg",
-      "title": "Gerendai Károlyt és Kádár Tamást a kiválóság és szenvedély díjra jelölték a 16. European Festival Awardson",
-      "author": "Bánfi Benedek",
-      "category": "Zene",
-      "url": "https://deszkavizio.hu/gerendai-karolyt-es-kadar-tamast-a-kivalosag-es-szenvedely-dijra-jeloltek-a-16-european-festival-awardson/"
-    },
-    {
-      "filename": "8.jpg",
-      "title": "Experimentális posztpunk a Trafóban – érkezik az UREDDA",
-      "author": "Bánfi Benedek",
-      "category": "Zene",
-      "url": "https://deszkavizio.hu/experimentalis-posztpunk-a-trafoban-erkezik-az-uredda/"
-    },
-    {
-      "filename": "9.jpg",
-      "title": "Tényleg ennyire nem trendi ma a meet cute? – kritika a Hogyan nem lettem szerelmes című előadásról",
-      "author": "Molnár Dóra",
+      "title": "Kié az édesebb? – kritika a Closerről",
+      "author": "Ráth Orsolya",
       "category": "Színház",
-      "url": "https://deszkavizio.hu/tenyleg-ennyire-nem-trendi-ma-a-meet-cute-kritika-a-hogyan-nem-lettem-szerelmes-cimu-eloadasrol/"
+      "url": "https://deszkavizio.hu/kie-az-edesebb-kritika-a-closerrol/"
     }
   ]
 }
