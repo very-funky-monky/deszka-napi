@@ -1,61 +1,61 @@
 {
-  "target_date": "2026. 12. 12.",
+  "target_date": "2026. 12. 13.",
   "items": [
     {
       "filename": "0.jpg",
-      "title": "Müller Péter Sziámi 75 éves",
+      "title": "Cserhalmi György személyes történeteiről és színházi emlékeiről mesél a MOMkultban",
       "author": "Flaisz János",
       "category": "Színház",
-      "url": "https://deszkavizio.hu/muller-peter-sziami-75-eves/"
+      "url": "https://deszkavizio.hu/cserhalmi-gyorgy-szemelyes-torteneteirol-es-szinhazi-emlekeirol-mesel-a-momkultban/"
     },
     {
       "filename": "1.jpg",
-      "title": "Tudományos igényű kötet jelent meg a magyar jazzéletről",
-      "author": "Flaisz János",
-      "category": "Könyv",
-      "url": "https://deszkavizio.hu/tudomanyos-igenyu-kotet-jelent-meg-a-magyar-jazzeletrol/"
+      "title": "A Diótörő figurái táncolnak majd a szegedi dóm falain",
+      "author": "Molnár Dóra",
+      "category": "Mozgókép",
+      "url": "https://deszkavizio.hu/a-diotoro-figurai-tancolnak-majd-a-szegedi-dom-falain/"
     },
     {
       "filename": "2.jpg",
-      "title": "Jason Derulo és Shaggy is jön a Deja Vu Fesztiválra",
-      "author": "Bánfi Benedek",
-      "category": "Zene",
-      "url": "https://deszkavizio.hu/jason-derulo-es-shaggy-is-jon-a-deja-vu-fesztivalra/"
+      "title": "Idén Györfi Anna kapta a Balikó Tamás Nívódíjat",
+      "author": "Malik Andrea",
+      "category": "Színház",
+      "url": "https://deszkavizio.hu/iden-gyorfi-anna-kapta-a-baliko-tamas-nivodijat/"
     },
     {
       "filename": "3.jpg",
-      "title": "Elhunyt Pásztor Erzsi",
+      "title": "Felavatták a Fogarasi-installációt a CEU bécsi kampuszán",
       "author": "Malik Andrea",
-      "category": "Színház",
-      "url": "https://deszkavizio.hu/elhunyt-pasztor-erzsi/"
+      "category": "Képzőművészet",
+      "url": "https://deszkavizio.hu/felavattak-a-fogarasi-installaciot-a-ceu-becsi-kampuszan/"
     },
     {
       "filename": "4.jpg",
-      "title": "Hétvégi filmklub: Herendi Gábor – Karácsonyra megjövök (2026)",
-      "author": "Molnár Dóra",
-      "category": "Mozgókép",
-      "url": "https://deszkavizio.hu/hetvegi-filmklub-herendi-gabor-karacsonyra-megjovok-2026/"
+      "title": "Poirot visszatér: tizenkét kortárs krimiszerző ír novellát a belga detektívről",
+      "author": "Flaisz János",
+      "category": "Könyv",
+      "url": "https://deszkavizio.hu/poirot-visszater-tizenket-kortars-krimiszerzo-ir-novellat-a-belga-detektivrol/"
     },
     {
       "filename": "5.jpg",
-      "title": "Már látogatható a Pneuma Cosmic a Ludwig Múzeumban",
+      "title": "Érkezik a Miss Saigon a Szegedi Szabadtérire",
       "author": "Malik Andrea",
-      "category": "Képzőművészet",
-      "url": "https://deszkavizio.hu/mar-latogathato-a-pneuma-cosmic-a-ludwig-muzeumban/"
+      "category": "Színház",
+      "url": "https://deszkavizio.hu/erkezik-a-miss-saigon-a-szegedi-szabadterire/"
     },
     {
       "filename": "6.jpg",
-      "title": "A Győri Balett és a Széchenyi István Egyetem együttműködik a fenntartásában működő Tánc- és Képzőművészeti Általános Iskolával",
-      "author": "Bánfi Benedek",
-      "category": "Tánc",
-      "url": "https://deszkavizio.hu/a-gyori-balett-es-a-szechenyi-istvan-egyetem-egyuttmukodik-a-fenntartasaban-mukodo-tanc-es-kepzomuveszeti-altalanos-iskolaval/"
+      "title": "Virtuálisan is megtekinthető a Krasznahorkai-kiállítás",
+      "author": "Flaisz János",
+      "category": "Képzőművészet",
+      "url": "https://deszkavizio.hu/virtualisan-is-megtekintheto-a-krasznahorkai-kiallitas/"
     },
     {
       "filename": "7.jpg",
-      "title": "Kié az édesebb? – kritika a Closerről",
-      "author": "Ráth Orsolya",
+      "title": "“Egy művésznek, színésznek mindig jelen kell lennie” – Interjú Kiss Diána Magdolnával",
+      "author": "Flaisz János",
       "category": "Színház",
-      "url": "https://deszkavizio.hu/kie-az-edesebb-kritika-a-closerrol/"
+      "url": "https://deszkavizio.hu/egy-muvesznek-szinesznek-mindig-jelen-kell-lennie-interju-kiss-diana-magdolnaval/"
     }
   ]
 }
