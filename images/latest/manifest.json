@@ -1,61 +1,68 @@
 {
-  "target_date": "2026. 12. 13.",
+  "target_date": "2026. 12. 14.",
   "items": [
     {
       "filename": "0.jpg",
-      "title": "Cserhalmi György személyes történeteiről és színházi emlékeiről mesél a MOMkultban",
+      "title": "Szvetla Kjoszeva műfordító kapta a Balassi Műfordítói Nagydíjat",
       "author": "Flaisz János",
-      "category": "Színház",
-      "url": "https://deszkavizio.hu/cserhalmi-gyorgy-szemelyes-torteneteirol-es-szinhazi-emlekeirol-mesel-a-momkultban/"
+      "category": "Könyv",
+      "url": "https://deszkavizio.hu/szvetla-kjoszeva-mufordito-kapta-a-balassi-muforditoi-nagydijat/"
     },
     {
       "filename": "1.jpg",
-      "title": "A Diótörő figurái táncolnak majd a szegedi dóm falain",
+      "title": "Ingyenes filmválogatással készül a téli szünetre a Cinemira",
       "author": "Molnár Dóra",
       "category": "Mozgókép",
-      "url": "https://deszkavizio.hu/a-diotoro-figurai-tancolnak-majd-a-szegedi-dom-falain/"
+      "url": "https://deszkavizio.hu/ingyenes-filmvalogatassal-keszul-a-teli-szunetre-a-cinemira/"
     },
     {
       "filename": "2.jpg",
-      "title": "Idén Györfi Anna kapta a Balikó Tamás Nívódíjat",
-      "author": "Malik Andrea",
-      "category": "Színház",
-      "url": "https://deszkavizio.hu/iden-gyorfi-anna-kapta-a-baliko-tamas-nivodijat/"
+      "title": "Zsigeri reakciókat vált ki a SUB.LAB.PRO és Mészáros Máté új előadása",
+      "author": "Bánfi Benedek",
+      "category": "Tánc",
+      "url": "https://deszkavizio.hu/zsigeri-reakciokat-valt-ki-a-sub-lab-pro-es-meszaros-mate-uj-eloadasa/"
     },
     {
       "filename": "3.jpg",
-      "title": "Felavatták a Fogarasi-installációt a CEU bécsi kampuszán",
+      "title": "Már látogatható a Haarlem, észak Firenzéje című tárlat a Szépműben",
       "author": "Malik Andrea",
       "category": "Képzőművészet",
-      "url": "https://deszkavizio.hu/felavattak-a-fogarasi-installaciot-a-ceu-becsi-kampuszan/"
+      "url": "https://deszkavizio.hu/mar-latogathato-a-haarlem-eszak-firenzeje-cimu-tarlat-a-szepmuben/"
     },
     {
       "filename": "4.jpg",
-      "title": "Poirot visszatér: tizenkét kortárs krimiszerző ír novellát a belga detektívről",
-      "author": "Flaisz János",
-      "category": "Könyv",
-      "url": "https://deszkavizio.hu/poirot-visszater-tizenket-kortars-krimiszerzo-ir-novellat-a-belga-detektivrol/"
+      "title": "Lakner-Bognár Nóra a Savaria Szimfonikus Zenekar új igazgatója februártól",
+      "author": "Malik Andrea",
+      "category": "Zene",
+      "url": "https://deszkavizio.hu/lakner-bognar-nora-a-savaria-szimfonikus-zenekar-uj-igazgatoja-februartol/"
     },
     {
       "filename": "5.jpg",
-      "title": "Érkezik a Miss Saigon a Szegedi Szabadtérire",
-      "author": "Malik Andrea",
-      "category": "Színház",
-      "url": "https://deszkavizio.hu/erkezik-a-miss-saigon-a-szegedi-szabadterire/"
+      "title": "Még három hazai városban lehet elcsípni Boban Markovićot és zenekarát",
+      "author": "Bánfi Benedek",
+      "category": "Zene",
+      "url": "https://deszkavizio.hu/meg-harom-hazai-varosban-lehet-elcspini-boban-markovicot-es-zenekarat/"
     },
     {
       "filename": "6.jpg",
-      "title": "Virtuálisan is megtekinthető a Krasznahorkai-kiállítás",
+      "title": "Január 22-ig lehet jelentkezni az Erdélyi Irodalmi Tehetséggondozó Pályázatra",
       "author": "Flaisz János",
-      "category": "Képzőművészet",
-      "url": "https://deszkavizio.hu/virtualisan-is-megtekintheto-a-krasznahorkai-kiallitas/"
+      "category": "Könyv",
+      "url": "https://deszkavizio.hu/januar-22-ig-lehet-jelentkezni-az-erdelyi-irodalmi-tehetseggondozo-palyazatra/"
     },
     {
       "filename": "7.jpg",
-      "title": "“Egy művésznek, színésznek mindig jelen kell lennie” – Interjú Kiss Diána Magdolnával",
+      "title": "Gyilkosság, kémjátszma és a kis szürke agysejtek – Az órák című regényről",
+      "author": "Flaisz János",
+      "category": "Könyv",
+      "url": "https://deszkavizio.hu/gyilkossag-kemjatszma-es-a-kis-szurke-agysejtek-az-orak-cimu-regenyrol/"
+    },
+    {
+      "filename": "8.jpg",
+      "title": "Holle anyó Egerben is megrázza dunyháját – Megnéztük a Harlekin Bábszínház új előadását",
       "author": "Flaisz János",
       "category": "Színház",
-      "url": "https://deszkavizio.hu/egy-muvesznek-szinesznek-mindig-jelen-kell-lennie-interju-kiss-diana-magdolnaval/"
+      "url": "https://deszkavizio.hu/holle-anyo-egerben-is-megrazza-dunyhajat-megneztuk-a-harlekin-babszinhaz-uj-eloadasat/"
     }
   ]
 }
