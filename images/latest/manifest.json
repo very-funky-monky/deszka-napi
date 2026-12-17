@@ -1,61 +1,75 @@
 {
-  "target_date": "2026. 12. 15.",
+  "target_date": "2026. 12. 16.",
   "items": [
     {
       "filename": "0.jpg",
-      "title": "Sztarenki Pál 65 éves",
-      "author": "Flaisz János",
-      "category": "Színház",
-      "url": "https://deszkavizio.hu/sztarenki-pal-65-eves/"
+      "title": "Újabb fellépőket jelentett be a Bánkitó Fesztivál",
+      "author": "Bánfi Benedek",
+      "category": "Hírek",
+      "url": "https://deszkavizio.hu/ujabb-fellepoket-jelentett-be-a-bankito-fesztival/"
     },
     {
       "filename": "1.jpg",
-      "title": "Újabb rangos európai fesztiválon versenyez Horvát Lili filmje",
+      "title": "Több mint 700 külföldön alkotó magyar filmes története térképezhető fel az új digitális platformon",
       "author": "Molnár Dóra",
       "category": "Mozgókép",
-      "url": "https://deszkavizio.hu/ujabb-rangos-europai-fesztivalon-versenyez-horvat-lili-filmje/"
+      "url": "https://deszkavizio.hu/tobb-mint-700-kulfoldon-alkoto-magyar-filmes-tortenete-terkepezheto-fel-az-uj-digitalis-platformon/"
     },
     {
       "filename": "2.jpg",
-      "title": "100 gitáros 10000 fát ültet",
-      "author": "Bánfi Benedek",
-      "category": "Zene",
-      "url": "https://deszkavizio.hu/100-gitaros-10000-fat-ultet/"
+      "title": "Visky Andrást választották a Széchenyi Irodalmi és Művészeti Akadémia elnökévé",
+      "author": "Malik Andrea",
+      "category": "Könyv",
+      "url": "https://deszkavizio.hu/visky-andrast-valasztottak-a-szechenyi-irodalmi-es-muveszeti-akademia-elnokeve/"
     },
     {
       "filename": "3.jpg",
-      "title": "13 fiatal alkotó kap Móricz Zsigmond irodalmi ösztöndíjat 2027-ben",
+      "title": "Elveszettnek hitt John le Carré-regényre leltek Oxfordban",
       "author": "Flaisz János",
       "category": "Könyv",
-      "url": "https://deszkavizio.hu/13-fiatal-alkoto-kap-moricz-zsigmond-irodalmi-osztondijat-2027-ben/"
+      "url": "https://deszkavizio.hu/elveszettnek-hitt-john-le-carre-regenyre-leltek-oxfordban/"
     },
     {
       "filename": "4.jpg",
-      "title": "Átadták az Aase-, a Domján Edit- és Prológ-díjat, illetve a Bálint Lajos-vándorgyűrűt",
+      "title": "Tematikus séták a Zsolnay-mauzóleumban",
       "author": "Malik Andrea",
-      "category": "Színház",
-      "url": "https://deszkavizio.hu/atadtak-az-aase-a-domjan-edit-es-prolog-dijat-illetve-a-balint-lajos-vandorgyurut/"
+      "category": "Képzőművészet",
+      "url": "https://deszkavizio.hu/tematikus-setak-a-zsolnay-mauzoleumban/"
     },
     {
       "filename": "5.jpg",
-      "title": "Januárban debütál a Leánder és Lenszirom az Operaházban",
-      "author": "Malik Andrea",
-      "category": "Opera",
-      "url": "https://deszkavizio.hu/januarban-debutal-a-leander-es-lenszirom-az-operahazban/"
+      "title": "Mindenki Gyöngyhajú lányba szerelmes",
+      "author": "Bánfi Benedek",
+      "category": "Zene",
+      "url": "https://deszkavizio.hu/mindenki-gyongyhaju-lanyba-szerelmes/"
     },
     {
       "filename": "6.jpg",
-      "title": "Papírszívek mögött – Elolvastuk Cecelia Ahern új regényét",
+      "title": "Peller Károly rendezésében érkezik az Operettszínház új bemutatója",
       "author": "Flaisz János",
-      "category": "Könyv",
-      "url": "https://deszkavizio.hu/papirszivek-mogott-elolvastuk-cecelia-ahern-uj-regenyet/"
+      "category": "Színház",
+      "url": "https://deszkavizio.hu/peller-karoly-rendezeseben-erkezik-az-operettszinhaz-uj-bemutatoja/"
     },
     {
       "filename": "7.jpg",
-      "title": "„A Wicked előkelő helyen állt a bakancslistámon” – Interjú Kentaurral",
+      "title": "A Belvárosi Színházban ad karácsonyi koncertet Koós Réka",
       "author": "Steindl Gabriella",
-      "category": "Színház",
-      "url": "https://deszkavizio.hu/a-wicked-elokelo-helyen-allt-a-bakancslistamon-interju-kentaurral/"
+      "category": "Zene",
+      "url": "https://deszkavizio.hu/a-belvarosi-szinhazban-ad-karacsonyi-koncertet-koos-reka/"
+    },
+    {
+      "filename": "8.jpg",
+      "title": "José Carreras hamarosan Budapesten ad koncertet",
+      "author": "Malik Andrea",
+      "category": "Opera",
+      "url": "https://deszkavizio.hu/jose-carreras-hamarosan-budapesten-ad-koncertet/"
+    },
+    {
+      "filename": "9.jpg",
+      "title": "A hét könyve – Margaret Atwood: Életek könyve",
+      "author": "Flaisz János",
+      "category": "Könyv",
+      "url": "https://deszkavizio.hu/a-het-konyve-margaret-atwood-eletek-konyve/"
     }
   ]
 }
