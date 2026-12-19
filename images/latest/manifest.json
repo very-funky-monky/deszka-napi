@@ -1,75 +1,82 @@
 {
-  "target_date": "2026. 12. 17.",
+  "target_date": "2026. 12. 18.",
   "items": [
     {
       "filename": "0.jpg",
-      "title": "Szinetár Dóra 50 éves",
-      "author": "Flaisz János",
-      "category": "Színház",
-      "url": "https://deszkavizio.hu/szinetar-dora-50-eves/"
+      "title": "Steven Spielberg 80 éves",
+      "author": "Molnár Dóra",
+      "category": "Mozgókép",
+      "url": "https://deszkavizio.hu/steven-spielberg-80-eves/"
     },
     {
       "filename": "1.jpg",
-      "title": "Rieder Anna Róza az idei Horváth Péter Irodalmi Ösztöndíjas",
+      "title": "Emlékkötet jelent meg Mécs Károlyról",
       "author": "Flaisz János",
       "category": "Könyv",
-      "url": "https://deszkavizio.hu/rieder-anna-roza-az-idei-horvath-peter-irodalmi-osztondijas/"
+      "url": "https://deszkavizio.hu/emlekkotet-jelent-meg-mecs-karolyrol/"
     },
     {
       "filename": "2.jpg",
-      "title": "Három opera-klasszikus és egy gála jövőre a Margitszigeti Színházban",
+      "title": "A Magyar Banda és vendégei a Fonóban búcsúztatják az évet",
       "author": "Bánfi Benedek",
-      "category": "Opera",
-      "url": "https://deszkavizio.hu/harom-opera-klasszikus-es-egy-gala-jovore-a-margitszigeti-szinhazban/"
+      "category": "Zene",
+      "url": "https://deszkavizio.hu/a-magyar-banda-es-vendegei-a-fonoban-bucsuztatjak-az-evet/"
     },
     {
       "filename": "3.jpg",
-      "title": "Újra kiírta az induló előadói és zenekari pályázati felhívását az NKA",
-      "author": "Bánfi Benedek",
-      "category": "Zene",
-      "url": "https://deszkavizio.hu/ujra-kiirta-az-indulo-eloadoi-es-zenekari-palyazati-felhivasat-az-nka/"
+      "title": "Történelmi fordulat a képernyők előtt: a streaming megelőzte a hagyományos televíziózást 2026-ban",
+      "author": "Molnár Dóra",
+      "category": "Mozgókép",
+      "url": "https://deszkavizio.hu/tortenelmi-fordulat-a-kepernyok-elott-a-streaming-megelozte-a-hagyomanyos-televiziozast-2026-ban/"
     },
     {
       "filename": "4.jpg",
-      "title": "A Rákóczi út épületeire fókuszál a Budapest100 jövőre",
+      "title": "December 17-én bizonytalan időre bezár a Bethlen Téri Színház",
       "author": "Malik Andrea",
-      "category": "Képzőművészet",
-      "url": "https://deszkavizio.hu/a-rakoczi-ut-epuleteire-fokuszal-a-budapest100-jovore/"
+      "category": "Színház",
+      "url": "https://deszkavizio.hu/december-17-en-bizonytalan-idore-bezar-a-bethlen-teri-szinhaz/"
     },
     {
       "filename": "5.jpg",
-      "title": "Új bemutatóval és klasszikusokkal zárja a telet a Nemzeti Színház",
-      "author": "Flaisz János",
-      "category": "Színház",
-      "url": "https://deszkavizio.hu/uj-bemutatoval-es-klasszikusokkal-zarja-a-telet-a-nemzeti-szinhaz/"
+      "title": "Megújul A diótörő Pécsett",
+      "author": "Malik Andrea",
+      "category": "Zene",
+      "url": "https://deszkavizio.hu/megujul-a-diotoro-pecsett/"
     },
     {
       "filename": "6.jpg",
-      "title": "Átadták a Magyar Nyelvőr Díjakat",
+      "title": "Véget ért a VígArt jótékonysági árverés",
       "author": "Malik Andrea",
-      "category": "Könyv",
-      "url": "https://deszkavizio.hu/atadtak-a-magyar-nyelvor-dijakat/"
+      "category": "Színház",
+      "url": "https://deszkavizio.hu/veget-ert-a-vigart-jotekonysagi-arveres/"
     },
     {
       "filename": "7.jpg",
-      "title": "Rekord mennyiségű nevezés érkezett a Magyar Filmszemlére",
-      "author": "Molnár Dóra",
-      "category": "Mozgókép",
-      "url": "https://deszkavizio.hu/rekord-mennyisegu-nevezes-erkezett-a-magyar-filmszemlere/"
+      "title": "Kulturális fenntarthatósági napok a Müpában",
+      "author": "Bánfi Benedek",
+      "category": "Zene",
+      "url": "https://deszkavizio.hu/kulturalis-fenntarthatosagi-napok-a-mupaban/"
     },
     {
       "filename": "8.jpg",
-      "title": "Januártól lehet jelentkezni a 2027-es Bartók Világversenyre",
-      "author": "Malik Andrea",
-      "category": "Zene",
-      "url": "https://deszkavizio.hu/januartol-lehet-jelentkezni-a-2027-es-bartok-vilagversenyre/"
+      "title": "A gyilkosság véresen komoly dolog – kivéve, ha Richard Osman írja",
+      "author": "Flaisz János",
+      "category": "Könyv",
+      "url": "https://deszkavizio.hu/a-gyilkossag-veresen-komoly-dolog-kiveve-ha-richard-osman-irja/"
     },
     {
       "filename": "9.jpg",
-      "title": "Tétre, helyre, befutóra – kritika az Anna Karenina musicalváltozatáról",
+      "title": "„Ha már nincs játékkedve az embernek, abba kell hagyni” – interjú Varga Máriával",
+      "author": "Bánfi Benedek",
+      "category": "Színház",
+      "url": "https://deszkavizio.hu/ha-mar-nincs-jatekkedve-az-embernek-abba-kell-hagyni-interju-varga-mariaval/"
+    },
+    {
+      "filename": "10.jpg",
+      "title": "Még egyszer a csúcsra – kritika a Solness építőmester című előadásról",
       "author": "Ráth Orsolya",
       "category": "Színház",
-      "url": "https://deszkavizio.hu/tetre-helyre-befutora-kritika-az-anna-karenina-musicalvaltozatarol/"
+      "url": "https://deszkavizio.hu/meg-egyszer-a-csucsra-kritika-a-solness-epitomester-cimu-eloadasrol/"
     }
   ]
 }
