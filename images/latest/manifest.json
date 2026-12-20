@@ -1,82 +1,54 @@
 {
-  "target_date": "2026. 12. 18.",
+  "target_date": "2026. 12. 19.",
   "items": [
     {
       "filename": "0.jpg",
-      "title": "Steven Spielberg 80 éves",
-      "author": "Molnár Dóra",
-      "category": "Mozgókép",
-      "url": "https://deszkavizio.hu/steven-spielberg-80-eves/"
+      "title": "Novák Eszter rendezésében érkezik a Viktória a Szegedre",
+      "author": "Flaisz János",
+      "category": "Színház",
+      "url": "https://deszkavizio.hu/novak-eszter-rendezeseben-erkezik-a-viktoria-a-szegedre/"
     },
     {
       "filename": "1.jpg",
-      "title": "Emlékkötet jelent meg Mécs Károlyról",
-      "author": "Flaisz János",
-      "category": "Könyv",
-      "url": "https://deszkavizio.hu/emlekkotet-jelent-meg-mecs-karolyrol/"
+      "title": "A Jazzösszefogás közös ütemtervet sürget a minisztériummal",
+      "author": "Bánfi Benedek",
+      "category": "Zene",
+      "url": "https://deszkavizio.hu/a-jazzosszefogas-kozos-utemtervet-surget-a-miniszteriummal/"
     },
     {
       "filename": "2.jpg",
-      "title": "A Magyar Banda és vendégei a Fonóban búcsúztatják az évet",
+      "title": "Lugosi Béla életéből és legendájából inspirálódott a Gradient Kortárs Balett Debrecen új előadása",
       "author": "Bánfi Benedek",
-      "category": "Zene",
-      "url": "https://deszkavizio.hu/a-magyar-banda-es-vendegei-a-fonoban-bucsuztatjak-az-evet/"
+      "category": "Tánc",
+      "url": "https://deszkavizio.hu/lugosi-bela-eletebol-es-legendajabol-inspiralodott-a-gradient-kortars-balett-debrecen-uj-eloadasa/"
     },
     {
       "filename": "3.jpg",
-      "title": "Történelmi fordulat a képernyők előtt: a streaming megelőzte a hagyományos televíziózást 2026-ban",
+      "title": "A Sundance versenyprogramjába jutott Kreif Zsuzsanna új animációja",
       "author": "Molnár Dóra",
       "category": "Mozgókép",
-      "url": "https://deszkavizio.hu/tortenelmi-fordulat-a-kepernyok-elott-a-streaming-megelozte-a-hagyomanyos-televiziozast-2026-ban/"
+      "url": "https://deszkavizio.hu/a-sundance-versenyprogramjaba-jutott-kreif-zsuzsanna-uj-animacioja/"
     },
     {
       "filename": "4.jpg",
-      "title": "December 17-én bizonytalan időre bezár a Bethlen Téri Színház",
-      "author": "Malik Andrea",
-      "category": "Színház",
-      "url": "https://deszkavizio.hu/december-17-en-bizonytalan-idore-bezar-a-bethlen-teri-szinhaz/"
+      "title": "Hétvégi Filmklub: Denis Villeneuve – Dűne: Harmadik rész (2026)",
+      "author": "Molnár Dóra",
+      "category": "Mozgókép",
+      "url": "https://deszkavizio.hu/hetvegi-filmklub-denis-villeneuve-dune-harmadik-resz-2026/"
     },
     {
       "filename": "5.jpg",
-      "title": "Megújul A diótörő Pécsett",
+      "title": "Interaktív kiállítás nyílt a Gerbeaud-házban",
       "author": "Malik Andrea",
-      "category": "Zene",
-      "url": "https://deszkavizio.hu/megujul-a-diotoro-pecsett/"
+      "category": "Képzőművészet",
+      "url": "https://deszkavizio.hu/interaktiv-kiallitas-nyilt-a-gerbeaud-hazban/"
     },
     {
       "filename": "6.jpg",
-      "title": "Véget ért a VígArt jótékonysági árverés",
-      "author": "Malik Andrea",
-      "category": "Színház",
-      "url": "https://deszkavizio.hu/veget-ert-a-vigart-jotekonysagi-arveres/"
-    },
-    {
-      "filename": "7.jpg",
-      "title": "Kulturális fenntarthatósági napok a Müpában",
-      "author": "Bánfi Benedek",
-      "category": "Zene",
-      "url": "https://deszkavizio.hu/kulturalis-fenntarthatosagi-napok-a-mupaban/"
-    },
-    {
-      "filename": "8.jpg",
-      "title": "A gyilkosság véresen komoly dolog – kivéve, ha Richard Osman írja",
+      "title": "Két programmal búcsúztatja az évet a Radnóti Színház",
       "author": "Flaisz János",
-      "category": "Könyv",
-      "url": "https://deszkavizio.hu/a-gyilkossag-veresen-komoly-dolog-kiveve-ha-richard-osman-irja/"
-    },
-    {
-      "filename": "9.jpg",
-      "title": "„Ha már nincs játékkedve az embernek, abba kell hagyni” – interjú Varga Máriával",
-      "author": "Bánfi Benedek",
       "category": "Színház",
-      "url": "https://deszkavizio.hu/ha-mar-nincs-jatekkedve-az-embernek-abba-kell-hagyni-interju-varga-mariaval/"
-    },
-    {
-      "filename": "10.jpg",
-      "title": "Még egyszer a csúcsra – kritika a Solness építőmester című előadásról",
-      "author": "Ráth Orsolya",
-      "category": "Színház",
-      "url": "https://deszkavizio.hu/meg-egyszer-a-csucsra-kritika-a-solness-epitomester-cimu-eloadasrol/"
+      "url": "https://deszkavizio.hu/ket-programmal-bucsuztatja-az-evet-a-radnoti-szinhaz/"
     }
   ]
 }
