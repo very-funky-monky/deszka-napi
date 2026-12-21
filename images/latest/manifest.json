@@ -1,54 +1,61 @@
 {
-  "target_date": "2026. 12. 19.",
+  "target_date": "2026. 12. 20.",
   "items": [
     {
       "filename": "0.jpg",
-      "title": "Novák Eszter rendezésében érkezik a Viktória a Szegedre",
+      "title": "Ágoston Katalin 40 éves",
       "author": "Flaisz János",
       "category": "Színház",
-      "url": "https://deszkavizio.hu/novak-eszter-rendezeseben-erkezik-a-viktoria-a-szegedre/"
+      "url": "https://deszkavizio.hu/agoston-katalin-40-eves/"
     },
     {
       "filename": "1.jpg",
-      "title": "A Jazzösszefogás közös ütemtervet sürget a minisztériummal",
+      "title": "Karácsonyi orgonakoncertet rendeznek a Pannonhalmi Főapátságban",
       "author": "Bánfi Benedek",
       "category": "Zene",
-      "url": "https://deszkavizio.hu/a-jazzosszefogas-kozos-utemtervet-surget-a-miniszteriummal/"
+      "url": "https://deszkavizio.hu/karacsonyi-orgonakoncertet-rendeznek-a-pannonhalmi-foapatsagban/"
     },
     {
       "filename": "2.jpg",
-      "title": "Lugosi Béla életéből és legendájából inspirálódott a Gradient Kortárs Balett Debrecen új előadása",
+      "title": "A Dante Casino új előadása Taylor Swift albumából inspirálódik",
       "author": "Bánfi Benedek",
-      "category": "Tánc",
-      "url": "https://deszkavizio.hu/lugosi-bela-eletebol-es-legendajabol-inspiralodott-a-gradient-kortars-balett-debrecen-uj-eloadasa/"
+      "category": "Zene",
+      "url": "https://deszkavizio.hu/a-dante-casino-uj-eloadasa-taylor-swift-albumabol-inspiralodik/"
     },
     {
       "filename": "3.jpg",
-      "title": "A Sundance versenyprogramjába jutott Kreif Zsuzsanna új animációja",
+      "title": "Takács Ildikó Katalin vezeti a Nemzeti Filmintézetet",
       "author": "Molnár Dóra",
       "category": "Mozgókép",
-      "url": "https://deszkavizio.hu/a-sundance-versenyprogramjaba-jutott-kreif-zsuzsanna-uj-animacioja/"
+      "url": "https://deszkavizio.hu/takacs-ildiko-katalin-vezeti-a-nemzeti-filmintezetet/"
     },
     {
       "filename": "4.jpg",
-      "title": "Hétvégi Filmklub: Denis Villeneuve – Dűne: Harmadik rész (2026)",
-      "author": "Molnár Dóra",
+      "title": "Filmként és könyvként is megújulva tért vissza Andersen meséje",
+      "author": "Flaisz János",
       "category": "Mozgókép",
-      "url": "https://deszkavizio.hu/hetvegi-filmklub-denis-villeneuve-dune-harmadik-resz-2026/"
+      "url": "https://deszkavizio.hu/filmkent-es-konyvkent-is-megujulva-tert-vissza-andersen-meseje/"
     },
     {
       "filename": "5.jpg",
-      "title": "Interaktív kiállítás nyílt a Gerbeaud-házban",
-      "author": "Malik Andrea",
-      "category": "Képzőművészet",
-      "url": "https://deszkavizio.hu/interaktiv-kiallitas-nyilt-a-gerbeaud-hazban/"
+      "title": "Emlékkötet jelent meg a mohácsi vész 500. évfordulója alkalmából",
+      "author": "Flaisz János",
+      "category": "Könyv",
+      "url": "https://deszkavizio.hu/emlekkotet-jelent-meg-a-mohacsi-vesz-500-evforduloja-alkalmabol/"
     },
     {
       "filename": "6.jpg",
-      "title": "Két programmal búcsúztatja az évet a Radnóti Színház",
+      "title": "A hazafiság álarca mögött – Megjelent az új Kondor Vilmos-krimi",
+      "author": "Flaisz János",
+      "category": "Könyv",
+      "url": "https://deszkavizio.hu/a-hazafisag-alarca-mogott-megjelent-az-uj-kondor-vilmos-krimi/"
+    },
+    {
+      "filename": "7.jpg",
+      "title": "„Az emberek nagyon hálásak, hogy náluk is megvalósulhat az a csoda, amit színháznak hívunk” – Interjú Derzsi Györggyel",
       "author": "Flaisz János",
       "category": "Színház",
-      "url": "https://deszkavizio.hu/ket-programmal-bucsuztatja-az-evet-a-radnoti-szinhaz/"
+      "url": "https://deszkavizio.hu/az-emberek-nagyon-halasak-hogy-naluk-is-megvalosulhat-az-a-csoda-amit-szinhaznak-hivunk-interju-derzsi-gyorggyel/"
     }
   ]
 }
