@@ -1,61 +1,54 @@
 {
-  "target_date": "2026. 12. 21.",
+  "target_date": "2026. 12. 22.",
   "items": [
     {
       "filename": "0.jpg",
-      "title": "Demjén Ferenc 80 éves",
-      "author": "Bánfi Benedek",
-      "category": "Zene",
-      "url": "https://deszkavizio.hu/demjen-ferenc-80-eves/"
+      "title": "Megújul a debreceni MODEM Modern és Kortárs Művészeti Központ",
+      "author": "Malik Andrea",
+      "category": "Képzőművészet",
+      "url": "https://deszkavizio.hu/megujul-a-debreceni-modem-modern-es-kortars-muveszeti-kozpont/"
     },
     {
       "filename": "1.jpg",
-      "title": "Ifjúsági zsűridíjat nyert Horvát Lili filmje a Les Arcs Filmfesztiválon",
+      "title": "Tízezer eurós támogatást nyert Csuja László készülő magyar westernfilmje",
       "author": "Molnár Dóra",
       "category": "Mozgókép",
-      "url": "https://deszkavizio.hu/ifjusagi-zsuridijat-nyert-horvat-lili-filmje-a-les-arcs-filmfesztivalon/"
+      "url": "https://deszkavizio.hu/tizezer-euros-tamogatast-nyert-csuja-laszlo-keszulo-magyar-westernfilmje/"
     },
     {
       "filename": "2.jpg",
-      "title": "Káosz az operaházban – Debrecenbe érkezik A hőstenor",
-      "author": "Flaisz János",
-      "category": "Színház",
-      "url": "https://deszkavizio.hu/kaosz-az-operahazban-debrecenbe-erkezik-a-hostenor/"
+      "title": "Magyar szakember közreműködésével jön létre új kortárstánc-központ Chemnitzben",
+      "author": "Bánfi Benedek",
+      "category": "Tánc",
+      "url": "https://deszkavizio.hu/magyar-szakember-kozremukodesevel-jon-letre-uj-kortarstanc-kozpont-chemnitzben/"
     },
     {
       "filename": "3.jpg",
-      "title": "Három kontinensen lesznek láthatóak a Néprajzi Múzeum gyűjteményei az év végén",
-      "author": "Malik Andrea",
-      "category": "Képzőművészet",
-      "url": "https://deszkavizio.hu/harom-kontinensen-lesznek-lathatoak-a-neprajzi-muzeum-gyujtemenyei-az-ev-vegen/"
+      "title": "Krasznahorkai-kötettel búcsúzik az év végén bezáró Szekszárdi Nyomda",
+      "author": "Flaisz János",
+      "category": "Könyv",
+      "url": "https://deszkavizio.hu/krasznahorkai-kotettel-bucsuzik-az-ev-vegen-bezaro-szekszardi-nyomda/"
     },
     {
       "filename": "4.jpg",
-      "title": "Januárban indul a Thália Színház ifjúsági alkotóműhelye",
-      "author": "Malik Andrea",
-      "category": "Színház",
-      "url": "https://deszkavizio.hu/januarban-indul-a-thalia-szinhaz-ifjusagi-alkotomuhelye/"
+      "title": "Lovasi koncertmaratont tart jövőre, majd egy évre elvonul",
+      "author": "Bánfi Benedek",
+      "category": "Zene",
+      "url": "https://deszkavizio.hu/lovasi-koncertmaratont-tart-jovore-majd-egy-evre-elvonul/"
     },
     {
       "filename": "5.jpg",
-      "title": "Bogányi Gergely 15 olyan embert lát vendégül születésnapi koncertjén, akik magányosan töltötték a karácsonyt",
+      "title": "Az Újvidéki Színház a Monty Python musicaljét mutatja be",
       "author": "Bánfi Benedek",
-      "category": "Zene",
-      "url": "https://deszkavizio.hu/boganyi-gergely-15-olyan-embert-lat-vendegul-szuletesnapi-koncertjen-akik-maganyosan-toltottek-a-karacsonyt/"
+      "category": "Színház",
+      "url": "https://deszkavizio.hu/az-ujvideki-szinhaz-a-monty-python-musicaljet-mutatja-be/"
     },
     {
       "filename": "6.jpg",
-      "title": "A Kiscsillag folytatta a lemezét – itt A szürke rendes megfestése 2.",
-      "author": "Bánfi Benedek",
-      "category": "Zene",
-      "url": "https://deszkavizio.hu/a-kiscsillag-folytatta-a-lemezet-itt-a-szurke-rendes-megfestese-2/"
-    },
-    {
-      "filename": "7.jpg",
-      "title": "Lehet-e árulni a boldoságot? – Az egri Harlekin Bábszínházban jártunk",
-      "author": "Flaisz János",
+      "title": "Volt egyszer egy Rock Színház – Szolnoki Tibor",
+      "author": "Ráth Orsolya",
       "category": "Színház",
-      "url": "https://deszkavizio.hu/lehet-e-arulni-a-boldosagot-az-egri-harlekin-babszinhazban-jartunk/"
+      "url": "https://deszkavizio.hu/volt-egyszer-egy-rock-szinhaz-szolnoki-tibor/"
     }
   ]
 }
