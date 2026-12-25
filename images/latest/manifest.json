@@ -1,47 +1,12 @@
 {
-  "target_date": "2026. 12. 23.",
+  "target_date": "2026. 12. 24.",
   "items": [
     {
       "filename": "0.jpg",
-      "title": "Századik előadásához érkezik a SIX musical",
-      "author": "Flaisz János",
-      "category": "Színház",
-      "url": "https://deszkavizio.hu/szazadik-eloadasahoz-erkezik-a-six-musical/"
-    },
-    {
-      "filename": "1.jpg",
-      "title": "150 millió forintos kerettel támogatja a vidéki mozik fejlesztését az NFI",
-      "author": "Molnár Dóra",
-      "category": "Mozgókép",
-      "url": "https://deszkavizio.hu/150-millio-forintos-kerettel-tamogatja-a-videki-mozik-fejleszteset-az-nfi/"
-    },
-    {
-      "filename": "2.jpg",
-      "title": "900 gyermek tekinthette meg A diótörőt",
-      "author": "Flaisz János",
-      "category": "Opera",
-      "url": "https://deszkavizio.hu/900-gyermek-tekinthette-meg-a-diotorot/"
-    },
-    {
-      "filename": "3.jpg",
-      "title": "A karácsony nem egy érzelem – Léteznek egyáltalán jó karácsonyi dalok?",
+      "title": "Thuróczy Szabolcs 55 éves",
       "author": "Bánfi Benedek",
-      "category": "Zene",
-      "url": "https://deszkavizio.hu/a-karacsony-nem-egy-erzelem-leteznek-egyaltalan-jo-karacsonyi-dalok/"
-    },
-    {
-      "filename": "4.jpg",
-      "title": "Csoda ez az éj – kritika a Diótörő és Egérkirály című musicalről",
-      "author": "Ráth Orsolya",
-      "category": "Színház",
-      "url": "https://deszkavizio.hu/csoda-ez-az-ej-kritika-a-diotoro-es-egerkiraly-cimu-musicalrol/"
-    },
-    {
-      "filename": "5.jpg",
-      "title": "A hét könyve – Steve Berry: A Sátán bibliája",
-      "author": "Flaisz János",
-      "category": "Könyv",
-      "url": "https://deszkavizio.hu/a-het-konyve-steve-berry-a-satan-bibliaja/"
+      "category": "Mozgókép",
+      "url": "https://deszkavizio.hu/thuroczy-szabolcs-55-eves/"
     }
   ]
 }
