@@ -1,12 +1,40 @@
 {
-  "target_date": "2026. 12. 24.",
+  "target_date": "2026. 12. 25.",
   "items": [
     {
       "filename": "0.jpg",
-      "title": "Thuróczy Szabolcs 55 éves",
-      "author": "Bánfi Benedek",
+      "title": "Elindult a 10. Nagy Magyar Filmteszt Diákoknak",
+      "author": "Molnár Dóra",
       "category": "Mozgókép",
-      "url": "https://deszkavizio.hu/thuroczy-szabolcs-55-eves/"
+      "url": "https://deszkavizio.hu/elindult-a-10-nagy-magyar-filmteszt-diakoknak/"
+    },
+    {
+      "filename": "1.jpg",
+      "title": "Összegezte az évet a Magyar Könyvkiadók és Könyvterjesztők Egyesülése",
+      "author": "Flaisz János",
+      "category": "Könyv",
+      "url": "https://deszkavizio.hu/osszegezte-az-evet-a-magyar-konyvkiadok-es-konyvterjesztok-egyesulese/"
+    },
+    {
+      "filename": "2.jpg",
+      "title": "Teljes a Fishing on Orfű zenei programja",
+      "author": "Bánfi Benedek",
+      "category": "Zene",
+      "url": "https://deszkavizio.hu/teljes-a-fishing-on-orfu-zenei-programja/"
+    },
+    {
+      "filename": "3.jpg",
+      "title": "Erik vagy Fantom? – Összehasonlító elemzés Az Operaház fantomja két musicaladaptációjáról (I. rész)",
+      "author": "Szabó Száva Anna",
+      "category": "Színház",
+      "url": "https://deszkavizio.hu/erik-vagy-fantom-osszehasonlito-elemzes-az-operahaz-fantomja-ket-musicaladaptaciojarol-i-resz/"
+    },
+    {
+      "filename": "4.jpg",
+      "title": "„Nálunk is tud édes, sós és keserű lenni az élet” – interjú Balsai Mónival és Ujj Mészáros Károllyal",
+      "author": "Steindl Gabriella",
+      "category": "Színház",
+      "url": "https://deszkavizio.hu/nalunk-is-tud-edes-sos-es-keseru-lenni-az-elet-interju-balsai-monival-es-ujj-meszaros-karollyal/"
     }
   ]
 }
