@@ -1,40 +1,40 @@
 {
-  "target_date": "2026. 12. 25.",
+  "target_date": "2026. 12. 26.",
   "items": [
     {
       "filename": "0.jpg",
-      "title": "Elindult a 10. Nagy Magyar Filmteszt Diákoknak",
-      "author": "Molnár Dóra",
-      "category": "Mozgókép",
-      "url": "https://deszkavizio.hu/elindult-a-10-nagy-magyar-filmteszt-diakoknak/"
+      "title": "Ábrahám Edit 70 éves",
+      "author": "Flaisz János",
+      "category": "Színház",
+      "url": "https://deszkavizio.hu/abraham-edit-70-eves/"
     },
     {
       "filename": "1.jpg",
-      "title": "Összegezte az évet a Magyar Könyvkiadók és Könyvterjesztők Egyesülése",
+      "title": "50. előadását ünnepli Kolozsváron a Hegedűs a háztetőn",
       "author": "Flaisz János",
-      "category": "Könyv",
-      "url": "https://deszkavizio.hu/osszegezte-az-evet-a-magyar-konyvkiadok-es-konyvterjesztok-egyesulese/"
+      "category": "Színház",
+      "url": "https://deszkavizio.hu/50-eloadasat-unnepli-kolozsvaron-a-hegedus-a-hazteton/"
     },
     {
       "filename": "2.jpg",
-      "title": "Teljes a Fishing on Orfű zenei programja",
-      "author": "Bánfi Benedek",
-      "category": "Zene",
-      "url": "https://deszkavizio.hu/teljes-a-fishing-on-orfu-zenei-programja/"
+      "title": "Hétvégi Filmklub: Három dolog, amit érdemes megnézni az ünnepek alatt",
+      "author": "Molnár Dóra",
+      "category": "Mozgókép",
+      "url": "https://deszkavizio.hu/hetvegi-filmklub-harom-dolog-amit-erdemes-megnezni-az-unnepek-alatt/"
     },
     {
       "filename": "3.jpg",
-      "title": "Erik vagy Fantom? – Összehasonlító elemzés Az Operaház fantomja két musicaladaptációjáról (I. rész)",
+      "title": "Erik vagy Fantom? – Összehasonlító elemzés Az Operaház fantomja két musicaladaptációjáról (II. rész)",
       "author": "Szabó Száva Anna",
       "category": "Színház",
-      "url": "https://deszkavizio.hu/erik-vagy-fantom-osszehasonlito-elemzes-az-operahaz-fantomja-ket-musicaladaptaciojarol-i-resz/"
+      "url": "https://deszkavizio.hu/erik-vagy-fantom-osszehasonlito-elemzes-az-operahaz-fantomja-ket-musicaladaptaciojarol-ii-resz/"
     },
     {
       "filename": "4.jpg",
-      "title": "„Nálunk is tud édes, sós és keserű lenni az élet” – interjú Balsai Mónival és Ujj Mészáros Károllyal",
-      "author": "Steindl Gabriella",
+      "title": "Üres palack, üres színpad – a Vígszínház Cseresznyéskertjéről",
+      "author": "Bánfi Benedek",
       "category": "Színház",
-      "url": "https://deszkavizio.hu/nalunk-is-tud-edes-sos-es-keseru-lenni-az-elet-interju-balsai-monival-es-ujj-meszaros-karollyal/"
+      "url": "https://deszkavizio.hu/ures-palack-ures-szinpad-a-vigszinhaz-cseresznyeskertjerol/"
     }
   ]
 }
