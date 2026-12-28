@@ -1,40 +1,40 @@
 {
-  "target_date": "2026. 12. 26.",
+  "target_date": "2026. 12. 27.",
   "items": [
     {
       "filename": "0.jpg",
-      "title": "Ábrahám Edit 70 éves",
-      "author": "Flaisz János",
-      "category": "Színház",
-      "url": "https://deszkavizio.hu/abraham-edit-70-eves/"
+      "title": "Sikeresen lezajlott az ötödik Mucisum Laude énekverseny",
+      "author": "Malik Andrea",
+      "category": "Opera",
+      "url": "https://deszkavizio.hu/sikeresen-lezajlott-az-otodik-mucisum-laude-enekverseny/"
     },
     {
       "filename": "1.jpg",
-      "title": "50. előadását ünnepli Kolozsváron a Hegedűs a háztetőn",
-      "author": "Flaisz János",
-      "category": "Színház",
-      "url": "https://deszkavizio.hu/50-eloadasat-unnepli-kolozsvaron-a-hegedus-a-hazteton/"
+      "title": "Hernádi Ambrus dokumentumfilmjét és Schwechtje Mihály politikai thrillerét is támogatja az NFI",
+      "author": "Molnár Dóra",
+      "category": "Mozgókép",
+      "url": "https://deszkavizio.hu/hernadi-ambrus-dokumentumfilmjet-es-schwechtje-mihaly-politikai-thrilleret-is-tamogatja-az-nfi/"
     },
     {
       "filename": "2.jpg",
-      "title": "Hétvégi Filmklub: Három dolog, amit érdemes megnézni az ünnepek alatt",
-      "author": "Molnár Dóra",
-      "category": "Mozgókép",
-      "url": "https://deszkavizio.hu/hetvegi-filmklub-harom-dolog-amit-erdemes-megnezni-az-unnepek-alatt/"
+      "title": "Richlandben elszabadultak a szörnyek – Megérkezett John Scalzi új regénye",
+      "author": "Flaisz János",
+      "category": "Könyv",
+      "url": "https://deszkavizio.hu/richlandben-elszabadultak-a-szornyek-megerkezett-john-scalzi-uj-regenye/"
     },
     {
       "filename": "3.jpg",
-      "title": "Erik vagy Fantom? – Összehasonlító elemzés Az Operaház fantomja két musicaladaptációjáról (II. rész)",
+      "title": "Erik vagy Fantom? – Összehasonlító elemzés Az Operaház fantomja két musicaladaptációjáról (III. rész)",
       "author": "Szabó Száva Anna",
       "category": "Színház",
-      "url": "https://deszkavizio.hu/erik-vagy-fantom-osszehasonlito-elemzes-az-operahaz-fantomja-ket-musicaladaptaciojarol-ii-resz/"
+      "url": "https://deszkavizio.hu/erik-vagy-fantom-osszehasonlito-elemzes-az-operahaz-fantomja-ket-musicaladaptaciojarol-iii-resz/"
     },
     {
       "filename": "4.jpg",
-      "title": "Üres palack, üres színpad – a Vígszínház Cseresznyéskertjéről",
+      "title": "„Mindig van feladat, de mindig lehet több” – interjú Ionescu Raullal",
       "author": "Bánfi Benedek",
       "category": "Színház",
-      "url": "https://deszkavizio.hu/ures-palack-ures-szinpad-a-vigszinhaz-cseresznyeskertjerol/"
+      "url": "https://deszkavizio.hu/mindig-van-feladat-de-mindig-lehet-tobb-interju-ionescu-raullal/"
     }
   ]
 }
