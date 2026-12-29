@@ -1,40 +1,40 @@
 {
-  "target_date": "2026. 12. 27.",
+  "target_date": "2026. 12. 28.",
   "items": [
     {
       "filename": "0.jpg",
-      "title": "Sikeresen lezajlott az ötödik Mucisum Laude énekverseny",
-      "author": "Malik Andrea",
-      "category": "Opera",
-      "url": "https://deszkavizio.hu/sikeresen-lezajlott-az-otodik-mucisum-laude-enekverseny/"
+      "title": "Tordai Teri 85 éves",
+      "author": "Flaisz János",
+      "category": "Színház",
+      "url": "https://deszkavizio.hu/tordai-teri-85-eves/"
     },
     {
       "filename": "1.jpg",
-      "title": "Hernádi Ambrus dokumentumfilmjét és Schwechtje Mihály politikai thrillerét is támogatja az NFI",
-      "author": "Molnár Dóra",
-      "category": "Mozgókép",
-      "url": "https://deszkavizio.hu/hernadi-ambrus-dokumentumfilmjet-es-schwechtje-mihaly-politikai-thrilleret-is-tamogatja-az-nfi/"
+      "title": "Tóth Krisztina kapta a Mészöly Miklós-díjat",
+      "author": "Malik Andrea",
+      "category": "Könyv",
+      "url": "https://deszkavizio.hu/toth-krisztina-kapta-a-meszoly-miklos-dijat/"
     },
     {
       "filename": "2.jpg",
-      "title": "Richlandben elszabadultak a szörnyek – Megérkezett John Scalzi új regénye",
-      "author": "Flaisz János",
-      "category": "Könyv",
-      "url": "https://deszkavizio.hu/richlandben-elszabadultak-a-szornyek-megerkezett-john-scalzi-uj-regenye/"
+      "title": "Nemzetközi sikereket ért el Wéninger Ákos dokumentumfilmje",
+      "author": "Malik Andrea",
+      "category": "Mozgókép",
+      "url": "https://deszkavizio.hu/nemzetkozi-sikereket-ert-el-weninger-akos-dokumentumfilmje/"
     },
     {
       "filename": "3.jpg",
-      "title": "Erik vagy Fantom? – Összehasonlító elemzés Az Operaház fantomja két musicaladaptációjáról (III. rész)",
-      "author": "Szabó Száva Anna",
-      "category": "Színház",
-      "url": "https://deszkavizio.hu/erik-vagy-fantom-osszehasonlito-elemzes-az-operahaz-fantomja-ket-musicaladaptaciojarol-iii-resz/"
+      "title": "Áprilisig látogatható a Néprajzi Múzeumban A szépség rítusai című kiállítás",
+      "author": "Malik Andrea",
+      "category": "Képzőművészet",
+      "url": "https://deszkavizio.hu/aprilisig-latogathato-a-neprajzi-muzeumban-a-szepseg-ritusai-cimu-kiallitas/"
     },
     {
       "filename": "4.jpg",
-      "title": "„Mindig van feladat, de mindig lehet több” – interjú Ionescu Raullal",
-      "author": "Bánfi Benedek",
+      "title": "Udvaros Dorottya Ibsent rendez Kecskeméten",
+      "author": "Malik Andrea",
       "category": "Színház",
-      "url": "https://deszkavizio.hu/mindig-van-feladat-de-mindig-lehet-tobb-interju-ionescu-raullal/"
+      "url": "https://deszkavizio.hu/udvaros-dorottya-ibsent-rendez-kecskemeten/"
     }
   ]
 }
