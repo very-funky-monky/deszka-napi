@@ -1,40 +1,40 @@
 {
-  "target_date": "2026. 12. 28.",
+  "target_date": "2026. 12. 29.",
   "items": [
     {
       "filename": "0.jpg",
-      "title": "Tordai Teri 85 éves",
+      "title": "Vasvári Csaba 60 éves",
       "author": "Flaisz János",
       "category": "Színház",
-      "url": "https://deszkavizio.hu/tordai-teri-85-eves/"
+      "url": "https://deszkavizio.hu/vasvari-csaba-60-eves/"
     },
     {
       "filename": "1.jpg",
-      "title": "Tóth Krisztina kapta a Mészöly Miklós-díjat",
+      "title": "Még lehet pályázni a III. Kerámiaművészeti Triennáléra",
       "author": "Malik Andrea",
-      "category": "Könyv",
-      "url": "https://deszkavizio.hu/toth-krisztina-kapta-a-meszoly-miklos-dijat/"
+      "category": "Képzőművészet",
+      "url": "https://deszkavizio.hu/meg-lehet-palyazni-a-iii-keramiamuveszeti-triennalera/"
     },
     {
       "filename": "2.jpg",
-      "title": "Nemzetközi sikereket ért el Wéninger Ákos dokumentumfilmje",
-      "author": "Malik Andrea",
+      "title": "Előkerült az Egy nap a világ előzetese",
+      "author": "Molnár Dóra",
       "category": "Mozgókép",
-      "url": "https://deszkavizio.hu/nemzetkozi-sikereket-ert-el-weninger-akos-dokumentumfilmje/"
+      "url": "https://deszkavizio.hu/elokerult-az-egy-nap-a-vilag-elozetese/"
     },
     {
       "filename": "3.jpg",
-      "title": "Áprilisig látogatható a Néprajzi Múzeumban A szépség rítusai című kiállítás",
-      "author": "Malik Andrea",
-      "category": "Képzőművészet",
-      "url": "https://deszkavizio.hu/aprilisig-latogathato-a-neprajzi-muzeumban-a-szepseg-ritusai-cimu-kiallitas/"
+      "title": "Megmarad a Zsolnay Fényfesztivál, de több pécsi rendezvény elmarad 2027-ben",
+      "author": "Bánfi Benedek",
+      "category": "Színház",
+      "url": "https://deszkavizio.hu/megmarad-a-zsolnay-fenyfesztival-de-tobb-pecsi-rendezveny-elmarad-2027-ben/"
     },
     {
       "filename": "4.jpg",
-      "title": "Udvaros Dorottya Ibsent rendez Kecskeméten",
-      "author": "Malik Andrea",
-      "category": "Színház",
-      "url": "https://deszkavizio.hu/udvaros-dorottya-ibsent-rendez-kecskemeten/"
+      "title": "Hiányzó Krisztusok – Votin Dóra talált deszkákból születő alkotásai",
+      "author": "Deszkavízió",
+      "category": "Képzőművészet",
+      "url": "https://deszkavizio.hu/hianyzo-krisztusok-votin-dora-talalt-deszkakbol-szuleto-alkotasai/"
     }
   ]
 }
