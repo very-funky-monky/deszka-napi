@@ -1,40 +1,40 @@
 {
-  "target_date": "2026. 12. 29.",
+  "target_date": "2026. 12. 30.",
   "items": [
     {
       "filename": "0.jpg",
-      "title": "Vasvári Csaba 60 éves",
+      "title": "Veszprémben lesz legközelebb szerelmes Shakespeare",
       "author": "Flaisz János",
       "category": "Színház",
-      "url": "https://deszkavizio.hu/vasvari-csaba-60-eves/"
+      "url": "https://deszkavizio.hu/veszpremben-lesz-legkozelebb-szerelmes-shakespeare/"
     },
     {
       "filename": "1.jpg",
-      "title": "Még lehet pályázni a III. Kerámiaművészeti Triennáléra",
+      "title": "Méhes László kapta idén a Ruttkai Éva-emlékgyűrűt",
       "author": "Malik Andrea",
-      "category": "Képzőművészet",
-      "url": "https://deszkavizio.hu/meg-lehet-palyazni-a-iii-keramiamuveszeti-triennalera/"
+      "category": "Színház",
+      "url": "https://deszkavizio.hu/mehes-laszlo-kapta-iden-a-ruttkai-eva-emlekgyurut/"
     },
     {
       "filename": "2.jpg",
-      "title": "Előkerült az Egy nap a világ előzetese",
-      "author": "Molnár Dóra",
-      "category": "Mozgókép",
-      "url": "https://deszkavizio.hu/elokerult-az-egy-nap-a-vilag-elozetese/"
+      "title": "POPZAJLÁS Spotlight – 2026 legjobb albumai",
+      "author": "Bánfi Benedek",
+      "category": "Zene",
+      "url": "https://deszkavizio.hu/popzajlas-spotlight-2026-legjobb-albumai/"
     },
     {
       "filename": "3.jpg",
-      "title": "Megmarad a Zsolnay Fényfesztivál, de több pécsi rendezvény elmarad 2027-ben",
-      "author": "Bánfi Benedek",
-      "category": "Színház",
-      "url": "https://deszkavizio.hu/megmarad-a-zsolnay-fenyfesztival-de-tobb-pecsi-rendezveny-elmarad-2027-ben/"
+      "title": "Ezek a magyar filmek érkeznek 2027 első hónapjaiban",
+      "author": "Molnár Dóra",
+      "category": "Mozgókép",
+      "url": "https://deszkavizio.hu/ezek-a-magyar-filmek-erkeznek-2027-elso-honapjaiban/"
     },
     {
       "filename": "4.jpg",
-      "title": "Hiányzó Krisztusok – Votin Dóra talált deszkákból születő alkotásai",
-      "author": "Deszkavízió",
-      "category": "Képzőművészet",
-      "url": "https://deszkavizio.hu/hianyzo-krisztusok-votin-dora-talalt-deszkakbol-szuleto-alkotasai/"
+      "title": "A hét könyve – Gisèle Pelicot: Himnusz az élethez",
+      "author": "Flaisz János",
+      "category": "Könyv",
+      "url": "https://deszkavizio.hu/a-het-konyve-gisele-pelicot-himnusz-az-elethez/"
     }
   ]
 }
