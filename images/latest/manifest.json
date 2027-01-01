@@ -1,40 +1,40 @@
 {
-  "target_date": "2026. 12. 30.",
+  "target_date": "2026. 12. 31.",
   "items": [
     {
       "filename": "0.jpg",
-      "title": "Veszprémben lesz legközelebb szerelmes Shakespeare",
-      "author": "Flaisz János",
+      "title": "Szemenyei János 45 éves",
+      "author": "Szabó Száva Anna",
       "category": "Színház",
-      "url": "https://deszkavizio.hu/veszpremben-lesz-legkozelebb-szerelmes-shakespeare/"
+      "url": "https://deszkavizio.hu/szemenyei-janos-45-eves/"
     },
     {
       "filename": "1.jpg",
-      "title": "Méhes László kapta idén a Ruttkai Éva-emlékgyűrűt",
+      "title": "Kerékpár- és sajtófotó-kiállítás a Móra Ferenc Múzeum 2027-es tervei között",
       "author": "Malik Andrea",
-      "category": "Színház",
-      "url": "https://deszkavizio.hu/mehes-laszlo-kapta-iden-a-ruttkai-eva-emlekgyurut/"
+      "category": "Képzőművészet",
+      "url": "https://deszkavizio.hu/kerekpar-es-sajtofoto-kiallitas-a-mora-ferenc-muzeum-2027-es-tervei-kozott/"
     },
     {
       "filename": "2.jpg",
-      "title": "POPZAJLÁS Spotlight – 2026 legjobb albumai",
+      "title": "A Csík zenekarral köszönti az újévet a 60 éves salgótarjáni József Attila Művelődési Központ",
       "author": "Bánfi Benedek",
       "category": "Zene",
-      "url": "https://deszkavizio.hu/popzajlas-spotlight-2026-legjobb-albumai/"
+      "url": "https://deszkavizio.hu/a-csik-zenekarral-koszonti-az-ujevet-a-60-eves-salgotarjani-jozsef-attila-muvelodesi-kozpont/"
     },
     {
       "filename": "3.jpg",
-      "title": "Ezek a magyar filmek érkeznek 2027 első hónapjaiban",
-      "author": "Molnár Dóra",
-      "category": "Mozgókép",
-      "url": "https://deszkavizio.hu/ezek-a-magyar-filmek-erkeznek-2027-elso-honapjaiban/"
+      "title": "Kortárs magyar és külföldi szerzők uralják a kölcsönzési toplistákat",
+      "author": "Flaisz János",
+      "category": "Könyv",
+      "url": "https://deszkavizio.hu/kortars-magyar-es-kulfoldi-szerzok-uraljak-a-kolcsonzesi-toplistakat/"
     },
     {
       "filename": "4.jpg",
-      "title": "A hét könyve – Gisèle Pelicot: Himnusz az élethez",
-      "author": "Flaisz János",
-      "category": "Könyv",
-      "url": "https://deszkavizio.hu/a-het-konyve-gisele-pelicot-himnusz-az-elethez/"
+      "title": "A hónap legjobbja – december",
+      "author": "Deszkavízió",
+      "category": "Színház",
+      "url": "https://deszkavizio.hu/a-honap-legjobbja-december-6/"
     }
   ]
 }
