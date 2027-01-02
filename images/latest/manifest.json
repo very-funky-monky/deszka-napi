@@ -1,40 +1,12 @@
 {
-  "target_date": "2026. 12. 31.",
+  "target_date": "2027. 01. 01.",
   "items": [
     {
       "filename": "0.jpg",
-      "title": "Szemenyei János 45 éves",
-      "author": "Szabó Száva Anna",
-      "category": "Színház",
-      "url": "https://deszkavizio.hu/szemenyei-janos-45-eves/"
-    },
-    {
-      "filename": "1.jpg",
-      "title": "Kerékpár- és sajtófotó-kiállítás a Móra Ferenc Múzeum 2027-es tervei között",
-      "author": "Malik Andrea",
-      "category": "Képzőművészet",
-      "url": "https://deszkavizio.hu/kerekpar-es-sajtofoto-kiallitas-a-mora-ferenc-muzeum-2027-es-tervei-kozott/"
-    },
-    {
-      "filename": "2.jpg",
-      "title": "A Csík zenekarral köszönti az újévet a 60 éves salgótarjáni József Attila Művelődési Központ",
+      "title": "Jövőre visszafogottabb kereslet várható a magyar műtárgypiacon",
       "author": "Bánfi Benedek",
-      "category": "Zene",
-      "url": "https://deszkavizio.hu/a-csik-zenekarral-koszonti-az-ujevet-a-60-eves-salgotarjani-jozsef-attila-muvelodesi-kozpont/"
-    },
-    {
-      "filename": "3.jpg",
-      "title": "Kortárs magyar és külföldi szerzők uralják a kölcsönzési toplistákat",
-      "author": "Flaisz János",
-      "category": "Könyv",
-      "url": "https://deszkavizio.hu/kortars-magyar-es-kulfoldi-szerzok-uraljak-a-kolcsonzesi-toplistakat/"
-    },
-    {
-      "filename": "4.jpg",
-      "title": "A hónap legjobbja – december",
-      "author": "Deszkavízió",
-      "category": "Színház",
-      "url": "https://deszkavizio.hu/a-honap-legjobbja-december-6/"
+      "category": "Képzőművészet",
+      "url": "https://deszkavizio.hu/jovore-visszafogottabb-kereslet-varhato-a-magyar-mutargypiacon/"
     }
   ]
 }
